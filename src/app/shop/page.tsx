@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server';
+import { createPublicClient } from '@/lib/supabase/public';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
@@ -42,7 +42,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   const priceFilter = params.price;
   const sort = params.sort;
   
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   let query = supabase
     .from('product_variants')
     .select('*, products!inner(title, slug, weave, count, construction, gsm, is_featured, tags, categories!inner(name, slug))');

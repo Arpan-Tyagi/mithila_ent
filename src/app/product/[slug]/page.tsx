@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server';
+import { createPublicClient } from '@/lib/supabase/public';
 import { jsonLd } from '@/lib/json-ld';
 import { notFound } from 'next/navigation';
 import ProductBuyBox from './ProductBuyBox';
@@ -22,7 +22,7 @@ function oneYearFromToday(): string {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const siteUrl = getSiteUrl();
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data: dbProduct } = await supabase
     .from('products')
     .select('title, description, product_variants(images)')
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   
   // Fetch product and its variants
   const { data: dbProduct } = await supabase

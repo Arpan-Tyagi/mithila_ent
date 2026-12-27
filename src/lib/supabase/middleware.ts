@@ -17,8 +17,20 @@ export async function updateSession(request: NextRequest) {
     request,
   })
 
-  // 1. Rate Limiting Logic (Upstash Redis)
-  if (ratelimit) {
+  const pathname = request.nextUrl.pathname
+  const needsUser =
+    pathname.startsWith('/account') ||
+    pathname.startsWith('/admin') ||
+    pathname.startsWith('/checkout')
+  const isAuthPage = pathname.startsWith('/login') || pathname.startsWith('/signup')
+  const isApiRoute = pathname.startsWith('/api/')
+  const hasSupabaseCookie = request.cookies
+    .getAll()
+    .some((c) => c.name.startsWith('sb-') && c.name.includes('-auth-token'))
+
+  // 1. Rate Limiting Logic (Upstash Redis) — API routes only so anonymous
+  // public GET pages and bots don't burn network round-trips or CPU.
+  if (ratelimit && isApiRoute) {
     const ip = request.headers.get('x-forwarded-for') ?? '127.0.0.1'
     const { success, limit, reset, remaining } = await ratelimit.limit(`ratelimit_${ip}`)
 
@@ -32,6 +44,11 @@ export async function updateSession(request: NextRequest) {
         },
       })
     }
+  }
+
+  // Skip Supabase auth network round-trip on anonymous public page views.
+  if (!needsUser && !isAuthPage && !hasSupabaseCookie) {
+    return supabaseResponse
   }
 
   // 2. Supabase Auth Logic
@@ -62,10 +79,9 @@ export async function updateSession(request: NextRequest) {
 
   // Route protection (routing only: every page, action and route handler
   // re-checks through the DAL in src/lib/dal/session.ts).
-  const pathname = request.nextUrl.pathname
-  const needsUser = pathname.startsWith('/account') || pathname.startsWith('/admin')
+  const requiresLoginRedirect = pathname.startsWith('/account') || pathname.startsWith('/admin')
 
-  if (needsUser && !user) {
+  if (requiresLoginRedirect && !user) {
     // Send them back where they were going once they sign in. The login page
     // passes this through safeNextPath, so it can only be a same-site path.
     const url = request.nextUrl.clone()

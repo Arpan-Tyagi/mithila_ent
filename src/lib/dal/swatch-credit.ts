@@ -1,6 +1,7 @@
 import 'server-only';
 import { cache } from 'react';
 import { createClient } from '@/lib/supabase/server';
+import { createPublicClient } from '@/lib/supabase/public';
 import { getSessionUser } from '@/lib/dal/session';
 
 // Swatch kit settings are public (price and size shown on product pages).
@@ -11,7 +12,7 @@ export interface SwatchSettings {
 }
 
 export const getSwatchSettings = cache(async (): Promise<SwatchSettings> => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase
     .from('swatch_settings')
     .select('enabled, kit_price, max_swatches')

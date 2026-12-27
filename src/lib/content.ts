@@ -41,7 +41,7 @@ export const getStoreSettings = unstable_cache(
     }
   },
   ['store-settings'],
-  { revalidate: 60, tags: ['store-settings'] }
+  { revalidate: 86400, tags: ['store-settings'] }
 );
 
 export const getSiteContentMap = unstable_cache(
@@ -67,7 +67,7 @@ export const getSiteContentMap = unstable_cache(
     }
   },
   ['site-content'],
-  { revalidate: 60, tags: ['site-content'] }
+  { revalidate: 86400, tags: ['site-content'] }
 );
 
 
@@ -85,5 +85,5 @@ export const getLatestVariants = unstable_cache(
     }
   },
   ['latest-variants'],
-  { revalidate: 60, tags: ['latest-products'] }
+  { revalidate: 86400, tags: ['latest-products'] }
 );
