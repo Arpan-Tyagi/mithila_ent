@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mithila-ent",
+  "compatibility_date": "2026-12-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "triggers": {
+    "crons": [
+      "0 0 * * *",
+      "30 0 * * *",
+      "0 1 * * *"
+    ]
+  },
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://www.mithilaenterprises.co.in"
+  }
+}
