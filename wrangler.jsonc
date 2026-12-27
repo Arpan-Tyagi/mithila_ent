@@ -18,7 +18,10 @@
     ]
   },
   "vars": {
-    "NEXT_PUBLIC_SITE_URL": "https://www.mithilaenterprises.co.in"
+    "NEXT_PUBLIC_SITE_URL": "https://www.mithilaenterprises.co.in",
+    "NEXT_PUBLIC_SUPABASE_URL": "https://nhmarliyovmucuqryceg.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_kDWLnzPt8MPfwoLpE12kJw_qF1DFebe",
+    "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_kDWLnzPt8MPfwoLpE12kJw_qF1DFebe"
   }
 ,
   "main": "vinext/server/fetch-handler"
