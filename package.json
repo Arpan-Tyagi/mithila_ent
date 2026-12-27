@@ -16,7 +16,11 @@
     "supabase:push": "npx supabase db push",
     "supabase:types": "npx supabase gen types typescript --linked > src/lib/supabase/database.types.ts",
     "test:redteam": "node tests/security-redteam/run.mjs",
-    "test:e2e:local": "node tests/e2e/run.mjs"
+    "test:e2e:local": "node tests/e2e/run.mjs",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "wrangler dev --config dist/server/wrangler.json",
+    "deploy:vinext": "vinext-cloudflare deploy --config dist/server/wrangler.json"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
@@ -29,6 +33,7 @@
     "@supabase/supabase-js": "^2.105.4",
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.38.0",
+    "@vinext/cloudflare": "^1.5.1",
     "botid": "^1.5.13",
     "clsx": "^2.1.1",
     "dotenv": "^17.4.2",
@@ -36,21 +41,26 @@
     "lucide-react": "^1.16.0",
     "next": "16.4.6",
     "razorpay": "^2.9.6",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-server-dom-webpack": "^19.3.1",
     "resend": "^6.12.4",
     "server-only": "^0.0.1",
     "tailwind-merge": "^3.6.0",
+    "vinext": "^1.4.9",
     "zod": "^4.6.7",
     "zustand": "^5.0.13"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
+    "@cloudflare/vite-plugin": "^1.72.4",
     "@playwright/test": "^1.60.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "24.19.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitejs/plugin-rsc": "^0.5.41",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "eslint-config-prettier": "^10.1.8",
@@ -61,6 +71,8 @@
     "tailwindcss": "^4",
     "typescript": "^5",
     "vite": "8.3.8",
-    "vitest": "5.1.0"
-  }
+    "vitest": "5.1.0",
+    "wrangler": "^4.177.0"
+  },
+  "type": "module"
 }

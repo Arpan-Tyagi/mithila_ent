@@ -20,4 +20,18 @@
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://www.mithilaenterprises.co.in"
   }
+,
+  "main": "vinext/server/fetch-handler"
+,
+  "assets": {
+    "directory": "dist/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/*",
+      "!/_next/static/*",
+      "!/*/_next/static/*"
+    ]
+  }
 }

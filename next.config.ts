@@ -122,5 +122,6 @@ const nextConfig: NextConfig = {
   },
 };
 
-// withBotId adds the two same-origin rewrites the BotID client script uses.
-export default withBotId(nextConfig);
+// withBotId adds Vercel-only same-origin rewrites for the BotID client script.
+// Skip it on non-Vercel targets such as Cloudflare Workers / vinext.
+export default process.env.VERCEL === "1" ? withBotId(nextConfig) : nextConfig;
