@@ -173,7 +173,7 @@ export const wholesaleData: Record<string, WholesaleCategory> = {
       { tier: 'Factory Contract', volume: '500m+', discount: 'Direct Mill Contract', description: 'Custom wale configurations and specialized garment wash-dyes.' }
     ],
     specifications: [
-      { label: 'Wale Structure', value: '6-Wale (Chunky Wide-Wale) & 14-Wale (Fine Baby Cord / Needlecord)' },
+      { label: 'Wale Structure', value: 'Jumbo / Wide-Wale (4–6 WPI) & Fine / Pinwale (14–21 WPI)' },
       { label: 'Abrasion Resistance', value: 'Heavy Duty (>30,000 Martindale Rub Cycles)' },
       { label: 'Hand-Feel', value: 'Plush, Velvety Texture with Vintage Aesthetic & Natural Give' },
       { label: 'Thermal Profile', value: 'Dense Pile Structure Providing Superior Cold-Weather Insulation' },
@@ -231,7 +231,7 @@ export const wholesaleData: Record<string, WholesaleCategory> = {
     metaTitle: 'Harris Tweed & Wool Tweed Wholesale India (MOQ 20m)',
     metaDescription: 'Wholesale Harris tweed and wool tweed fresh fabric rolls and export surplus stock lots in India. Herringbone, check, and blazer weights at wholesale prices. MOQ 20m.',
     heroHeadline: 'Wholesale Harris Tweed & Wool Tweed Rolls',
-    heroSummary: 'Production fresh rolls and verified wholesale surplus lots of heavyweight herringbone, barleycorn, and check tweeds for winter blazers, overcoats, and structured outerwear. MOQ 20 meters.',
+    heroSummary: 'Production fresh rolls and verified wholesale surplus lots of heavyweight herringbone, barleycorn, and check wool tweeds (including Harris-style tweed; authentic Orb-marked Harris Tweed is legally protected under the UK Harris Tweed Act 1993). MOQ 20 meters.',
     targetKeywords: [
       'harris tweed fabric india',
       'tweed fabric wholesale india',

@@ -250,7 +250,7 @@ export const fabricData: Record<string, FabricDetails> = {
     heroDescription: 'Heavyweight virgin wool tweed in herringbone, barleycorn, and check weaves. Supplied as production fresh fabric rolls and wholesale surplus stock lots (MOQ 20m) for winter blazers, overcoats, and structured outerwear.',
     howItsMade: 'Spun from dyed pure virgin wool fibers blended before spinning to create rich multi-tone heather flecks. Woven in dense twill, herringbone, and houndstooth structures and finished for weather resistance and structural body.',
     whereItsMade: 'Inspired by the classic Outer Hebrides weaving heritage of Scotland and stocked in New Delhi at TA-106, Okhla Estate Marg for rapid pan-India wholesale dispatch.',
-    history: 'Prized since the 19th century for country sport coats, overcoats, and heritage menswear, Harris-style tweed remains the gold standard for durable, cold-weather tailoring across India and export markets.',
+    history: 'Genuine Harris Tweed is legally protected under the UK Harris Tweed Act 1993 — it must be pure virgin wool dyed, spun, handwoven by islanders at their homes, and finished in the Outer Hebrides (bearing the Orb Certification Mark). Harris-style and heritage wool tweeds inspire winter tailoring across India and export markets.',
     benefits: [
       'Dense virgin wool weave resists wind, abrasion, and light moisture',
       'Holds crisp blazer lapels and structured overcoat silhouettes',
