@@ -366,11 +366,11 @@ Understanding commercial linen pricing begins with the raw material supply chain
 
 Wholesale roll pricing in the organized Indian market is fundamentally governed by Lea count and volume commitment. In 2026, wholesale single-bolt roll rates (50m to 100m continuous thaans) for verified 100% pure flax linen typically range between ₹580 and ₹720 per meter for 40 Lea heavyweight suiting and trouser fabrics (185–215 GSM). For 60 Lea luxury shirting linen (145–160 GSM), wholesale roll rates average ₹680 to ₹850 per meter depending on shade depth and finishing treatments (such as enzyme washing or aero-softening). Fine 80 Lea couture linens (115–130 GSM) command ₹950 to ₹1,250+ per meter due to high yarn breakages during weaving and limited loom availability.
 
-When establishing minimum order quantities with suppliers, designers must distinguish between Stock-Supported Rolls and Custom Vat Dye Runs. At Mithila Enterprises, our Okhla warehouse maintains ready stock in 32 solid colorways across 40 and 60 Lea with a minimum order quantity of just 50 meters (one full master bolt) per shade. This allows emerging brands to produce 25 to 30 shirts without locking up tens of thousands of rupees in dead warehouse inventory. For custom Pantone matching or specialized botanical vat dye lots, the technical threshold increases to 100 meters per colorway to ensure uniform temperature and chemical liquor equilibrium across the dyeing vessel.
+When establishing minimum order quantities with suppliers, designers must distinguish between Stock-Supported Rolls and Custom Vat Dye Runs. At Mithila Enterprises, our Okhla Estate Marg warehouse maintains ready stock across 40 and 60 Lea fresh rolls and export surplus lots with a minimum order quantity of just 20 meters per shade. This allows emerging brands to produce 25 to 30 shirts without locking up tens of thousands of rupees in dead warehouse inventory. For custom Pantone matching or specialized botanical vat dye lots, the technical threshold increases to 100 meters per colorway to ensure uniform temperature and chemical liquor equilibrium across the dyeing vessel.
 
 Technical verification on bulk delivery is non-negotiable for professional apparel manufacturing. Before releasing final payment on commercial rolls, garment brands should inspect three parameters: Roll Width Consistency (ensuring selvages remain uniform at 56"–58" across the entire 60-meter length without necking down in the center), Continuous Yardage Integrity (guaranteeing the roll is not a collection of spliced factory remnants stitched together), and Statutory Tax Invoicing. Under Indian GST 2.0 regulations, pure linen falls strictly under HSN Chapter 5309, carrying a flat 5% GST rate. Ensuring your invoice includes mandatory CGST Rule 46 data protects your business from input tax credit disallowances during annual audits.
 
-By sourcing directly from organized stockists stationed in industrial corridors like Okhla Phase-II, fashion labels bypass the congestion, cash-heavy transactions, and unverified fiber blends of unorganized bazaars. You gain traceable master bolts, lab-certified GSM reports, and reliable replenishment continuity that allows your brand to scale seamlessly from sampling prototypes to national retail distribution.`
+By sourcing directly from organized wholesale stockists at TA-106, Okhla Estate Marg, fashion labels bypass the congestion, cash-heavy transactions, and unverified fiber blends of unorganized bazaars. You gain traceable master bolts, lab-certified GSM reports, and reliable replenishment continuity for fresh rolls and export surplus stock lots (MOQ 20m).`
   },
   {
     slug: 'why-60-lea-linen-is-gold-standard-shirting',
@@ -390,10 +390,213 @@ Equally definitive is the character of crease memory in 60 Lea cloth. Counterfei
 
 For custom tailors and pattern makers, 60 Lea linen handles with remarkable stability on the cutting table. Because it is spun from long-staple heckled flax fibers, it possesses minimal mechanical stretch along both warp and weft, allowing collars, cuffs, and button plackets to hold razor-sharp pressed edges when paired with lightweight cotton canvas interlinings. At Mithila Enterprises, every meter of our 60 Lea pure linen is lab-tested for single-bolt continuity, pre-calibrated GSM consistency, and zero synthetic blending, making it the preferred shirting canvas for discerning designers and private tailoring clients across India.`
   },
+  {
+    slug: 'harris-tweed-fabric-india-blazer-guide',
+    title: 'Harris Tweed Fabric in India: Authentic Weight, Herringbone Patterns & Wholesale Buying Guide',
+    date: 'Dec 6, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Everything Indian designers, tailoring houses, and export brands need to know about sourcing Harris tweed fabric in India: GSM weights, herringbone vs barleycorn weaves, and wholesale MOQ 20m rolls.',
+    coverImage: '/images/fabrics/tweed.png',
+    content: `Searching for authentic Harris tweed fabric in India has grown rapidly among bespoke blazer makers, winter wedding studios, and export menswear labels. Yet many buyers struggle to distinguish true heavyweight wool tweed from flimsy polyester imitations that pill after one season and fail to hold a tailored lapel. Understanding tweed construction, GSM density, and wholesale sourcing terms is essential before committing to a winter production run.
+
+Authentic wool tweed relies on yarn-dyed virgin wool fibers blended before spinning to create subtle multi-tone heather depth. Unlike flat piece-dyed suiting cloth, a charcoal herringbone or moss-olive barleycorn tweed contains flecks of three to six dyed shades twisted together. This structural complexity resists visual staining, masks minor creases, and produces the rich heritage aesthetic prized in winter sport coats, structured overcoats, and contemporary Nehru jackets.
+
+For Indian winter collections (October through February), three GSM weight tiers dominate commercial production. Midweight tweeds (280–330 GSM) work exceptionally well for unlined chore coats, women's cropped boxy jackets, and North Indian winter blazers. Classic blazer weights (340–400 GSM) deliver crisp lapel roll and warm insulation for formal sport coats, waistcoats, and bandhgalas. Heavyweight overcoat tweeds (420–480 GSM) block biting wind and are engineered for European and North American export overcoats and capes.
+
+When comparing herringbone, houndstooth, barleycorn, and windowpane checks on the cutting table, pattern-matching allowance directly affects consumption. Solid heather and fine barleycorn weaves require minimal layout buffer (roughly 1.9–2.1 meters on 58-inch wide cloth for a standard blazer). Bold windowpane checks or large herringbone repeats demand an additional 10%–15% buffer so pocket flaps, lapels, and back center seams align cleanly.
+
+At Mithila Enterprises, we supply wool tweed and Harris-style tweed strictly on a wholesale basis — offering both production fresh fabric rolls and verified wholesale surplus stock lots with a minimum order quantity (MOQ) of 20 meters per pattern. Every roll is dispatched from TA-106, Okhla Estate Marg, New Delhi within 48 hours with GST 5% invoices (HSN 5111/5112) and a 14-day uncut return policy.`
+  },
+  {
+    slug: 'merino-wool-worsted-wool-fabric-price-india',
+    title: 'Merino Wool & Worsted Wool Fabric Price in India: GSM, Drape & Wholesale Suiting Guide',
+    date: 'Dec 10, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Realistic wholesale benchmarks for merino wool and worsted wool fabric price in India. Compare 240–360 GSM suiting weaves, yarn twist, and MOQ 20m fresh roll vs surplus stock buying.',
+    coverImage: '/images/fabrics/wool.png',
+    content: `When buyers search for merino wool fabric price in India or worsted wool fabric India, they encounter wildly inconsistent quotes ranging from ₹450 per meter to over ₹4,000 per meter. Understanding why prices diverge so sharply requires separating fiber purity, yarn combing method, and whether you are purchasing production fresh rolls or wholesale export surplus stock lots.
+
+Worsted wool refers to the spinning method: long wool fibers are combed parallel before spinning, yielding a smooth, dense, high-twist yarn with strong natural crease recovery. Merino wool refers to the breed and fineness of the fleece — prized for ultra-soft skin comfort, thermoregulation, and natural odor resistance. Combining both produces worsted merino suiting: the crisp, breathable backbone of luxury formal suits, bandhgalas, pleated trousers, and travel blazers.
+
+In the organized Indian wholesale market, wool-blend suiting (30%–50% wool with fine viscose or polyester for structure) typically lands around ₹550–₹850 per meter in 20m+ wholesale lots. Pure worsted merino wool rolls (240–300 GSM, 58-inch width) generally range from ₹1,200 to ₹2,400+ per meter depending on Super 100s–130s fineness and mill finish. Verified export surplus wool lots offer dramatic savings of 25%–45% off fresh-roll rates when exact dye-lot repeatability is not required for limited capsule runs.
+
+For Indian formalwear and winter tailoring, 240–270 GSM tropical or light twill worsted wool transitions seamlessly between air-conditioned boardrooms and cool evenings. Midweight 280–320 GSM serge and flannel-finish merino suits deliver ideal drape for three-piece suits, sherwanis, and winter trousers without excessive bulk. Always check roll width consistency (58 inches standard), natural crease bounce-back, and static behavior before cutting bulk orders.
+
+Mithila Enterprises supplies both production fresh rolls and wholesale surplus wool lots strictly at wholesale prices with an MOQ of 20 meters per shade. Inspect swatches before ordering, lock in GST 5% tax invoicing (HSN 5112), and receive dispatch within 48 hours from our Okhla Estate Marg warehouse in New Delhi.`
+  },
+  {
+    slug: 'sherpa-fleece-vs-polar-fleece-vs-flannel-guide',
+    title: 'Sherpa Fleece vs Polar Fleece vs Brushed Flannel: Warmth, GSM & Winter Wholesale Guide',
+    date: 'Dec 14, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Choosing the right winter warmth fabric for hoodies, lined jackets, overshirts, and loungewear. Compare sherpa fleece, polar fleece, organic fleece, and brushed cotton flannel by GSM and pilling resistance.',
+    coverImage: '/images/fabrics/fleece.png',
+    content: `Apparel brands planning winter outerwear, streetwear, and cozy loungewear consistently face one core fabric decision: sherpa fleece vs polar fleece vs brushed cotton flannel. While all three trap warm air against the body, their loft, breathability, sewing behavior, and aesthetic positioning serve completely different product lines and price points.
+
+Sherpa fleece mimics natural shearling sheep wool with a dense, curly high-pile surface (typically 280–420 GSM, 58–60 inch width). Its visual bulk delivers instant perceived warmth and luxury, making it the top performer for collar trims, lined denim or canvas jackets, half-zip pullovers, and thick winter throws. Because sherpa is bulky, pair it with sharp rotary cutters, wide seam allowances, and bound edges for clean interior construction.
+
+Polar fleece (200–320 GSM) uses a smoother, low-pile brushed knit face that provides excellent warmth-to-weight efficiency, rapid moisture-wicking, and easy layering under windbreakers. Anti-pill finishes on both faces are essential for mid-market hoodies, track jackets, and travel blankets. Organic cotton fleece variants swap synthetic loft for breathable natural warmth, appealing to conscious D2C labels targeting sustainable winter capsules.
+
+Brushed cotton flannel (160–240 GSM) is a woven rather than knitted cloth, gently napped on one or both sides to raise soft insulating fibers. Unlike fleece, flannel holds crisp shirt collars, button plackets, and pleated checks — making it the definitive choice for plaid flannel overshirts, winter pyjamas, and structured casual button-downs.
+
+At Mithila Enterprises, winter apparel manufacturers can source sherpa fleece, thermal fleece, and brushed cotton flannel strictly wholesale — both production fresh fabric rolls and export surplus stock lots at a 20-meter MOQ. Every consignment ships within 48 hours from TA-106, Okhla Estate Marg, New Delhi with full GST 5% invoicing.`
+  },
+  {
+    slug: 'cotton-velvet-vs-silk-velvet-vs-micro-velvet-guide',
+    title: 'Cotton Velvet vs Silk Velvet vs Micro-Velvet: Crush Resistance & Festive Wholesale Guide',
+    date: 'Dec 17, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Which velvet belongs in your festive blazers, bridal lehengas, and winter couture? Compare matte cotton velvet, fluid silk velvet, and synthetic micro-velvet by GSM, shine, breathability, and wholesale MOQ 20m.',
+    coverImage: '/images/fabrics/velvet.png',
+    content: `Velvet demand spikes across India every wedding and winter season, but choosing the wrong pile construction ruins silhouette structure and customer comfort. Comparing cotton velvet, silk velvet, and micro-velvet side-by-side clarifies which textile belongs in structured menswear blazers versus fluid bridal lehengas and eveningwear.
+
+Cotton velvet (300–380 GSM) is woven from natural combed cotton pile, delivering a rich, deep matte luster that photographs with regal elegance rather than plastic glare. Because natural cotton breathes and holds body, cotton velvet is the preferred choice for tailored Nehru jackets, tuxedo blazers, bandhgalas, structured winter skirts, and durable upholstery. It resists excessive static and wears comfortably through long indoor and outdoor ceremonies.
+
+Silk velvet (usually a silk-viscose pile on a silk georgette or chiffon backing, 180–240 GSM) offers liquid, waterfall drape and luminous depth. It excels in couture gowns, sarees, dupattas, and draped blouses — though its delicate pile demands dry cleaning and careful steam pressing on a needle board to avoid crush marks.
+
+Micro-velvet (polyester-based, 160–260 GSM) delivers budget-friendly softness and uniform surface sheen, making it popular for mass-market festive sets and lining trims. However, it traps heat more readily than cotton velvet and shows sharper shiny creases under prolonged pressure.
+
+When cutting any velvet in production, always lay every pattern piece in the same nap direction — reversing one sleeve against the bodice creates a dramatic shade mismatch under light. Mithila Enterprises supplies matte cotton velvet and festive pile fabrics in both production fresh rolls and wholesale surplus stock lots (MOQ 20m) with GST 5% invoicing and 14-day uncut returns.`
+  },
+  {
+    slug: 'pinwale-vs-jumbo-cord-corduroy-wholesale-guide',
+    title: 'Pinwale (14-Wale) vs Jumbo Cord (6-Wale) Corduroy: Guide for Trousers, Jackets & Bulk Rolls',
+    date: 'Dec 20, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Decode corduroy wale counts for your autumn/winter line: pinwale (14–21 wale), standard 8-wale, and chunky jumbo cord (6-wale) GSM, durability, and wholesale MOQ 20m supply in India.',
+    coverImage: '/images/fabrics/corduroy.png',
+    content: `Corduroy is defined by its vertical raised ridges — known as wales — and measured by wales per inch (WPI). A lower wale number means thicker, chunkier ridges and heavier visual texture; a higher wale number means finer, softer ridges that drape almost like brushed cotton twill. Selecting the right wale count separates a best-selling chore jacket from a stiff, overly bulky shirt.
+
+Pinwale corduroy (14 to 21 wales per inch, typically 220–270 GSM) features razor-fine ridges with supple drape and lightweight comfort. It is the ideal choice for winter button-down shirts, children's wear, fitted dresses, skirts, and lightweight overshirts. Because the ridges are tightly spaced, pinwale resists visible snagging and presses smoothly along collars and cuffs.
+
+Standard or mid-wale corduroy (8 to 11 wales per inch, 270–310 GSM) forms the versatile backbone of menswear and womenswear bottoms: relaxed pleated trousers, five-pocket pants, pinafores, and casual blazers. It balances crisp structure with comfortable daily wear across Indian autumn and winter climates.
+
+Jumbo cord / wide-wale corduroy (4 to 6 wales per inch, 310–360+ GSM) delivers unmistakable vintage workwear character with deep, plush vertical channels. Export outerwear brands and streetwear labels rely on jumbo cord for boxy trucker jackets, chore coats, statement wide-leg trousers, and durable cushions.
+
+Remember that corduroy is a directional pile fabric: cutting all pieces with the nap running downward creates darker, richer color depth; running it upward produces a slightly lighter sheen and rougher hand-feel. Never mix directions within one garment. Mithila Enterprises stocks both production fresh corduroy rolls and wholesale surplus lots at a 20-meter MOQ, dispatched within 48 hours from New Delhi.`
+  },
+  {
+    slug: 'irish-linen-vs-belgian-indian-flax-linen-india',
+    title: 'Irish Linen vs Belgian & Indian Flax Linen: How to Source Pure Linen Wholesale in India',
+    date: 'Dec 23, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Understand the real differences between Irish linen, Belgian flax, and Indian-woven pure linen — weave density, Lea counts, finishing, and how to source 100% pure linen rolls wholesale (MOQ 20m).',
+    coverImage: '/images/fabrics/linen.png',
+    content: `Buyers searching for Irish linen in India are almost always looking for the same benchmark qualities: crisp hand-feel, natural luminous slubs, breathable strength, and a garment that softens gracefully after every wash. Understanding how Irish, Belgian, and Indian pure flax linen relate helps apparel brands buy smarter without paying inflated middleman markups.
+
+Almost all fine European flax (Linum usitatissimum) originates in the damp coastal plains spanning northern France, Belgium, and the Netherlands. Historic Irish linen mills built global acclaim on wet-spinning these long flax fibers into ultra-even, high-luster yarns and finishing them with soft calendar treatments. Today, leading composite mills in India import certified European flax fiber and spin and weave pure 100% linen locally at highly competitive wholesale rates.
+
+For clothing manufacturers and bespoke shirtmakers, fiber origin matters less than four verifiable physical specs: Fiber Purity (100% flax vs cotton-linen or poly-viscose union blends), Lea Count (40 Lea heavyweight 185–215 GSM for trousers/jackets; 60 Lea 145–160 GSM gold standard for shirting; 80 Lea 115–130 GSM couture), Roll Width Consistency (56–58 inches full width), and Shrinkage Allowance (3%–5% natural relaxation before cutting).
+
+Always beware of ambiguous labels like "linen look" or "Irish feel" priced suspiciously low — genuine 100% pure flax carries a firm raw-material floor. Request a burn test, check for cool-touch thermal conductivity against the wrist, and inspect slubs for organic irregularity rather than mechanical repetition.
+
+Mithila Enterprises supplies production fresh pure linen rolls and verified export surplus linen stock lots strictly at wholesale prices with an MOQ of 20 meters per colorway. Request a swatch kit first to verify drape and opacity on your cutting table, then scale directly to 50m–500m+ rolls with statutory GST 5% invoicing (HSN 5309).`
+  },
+  {
+    slug: 'viscose-rayon-lyocell-vs-cotton-resortwear-guide',
+    title: 'Viscose Rayon & Lyocell vs Cotton: Drape, Breathability & Shrinkage Compared for Resortwear',
+    date: 'Dec 26, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Comparing viscose rayon, tender lyocell (Tencel), and organic cotton for fluid dresses, co-ord sets, and summer resortwear. Learn GSM targets, shrinkage behavior, and wholesale MOQ 20m sourcing.',
+    coverImage: '/images/fabrics/viscose.png',
+    content: `Resortwear labels and contemporary womenswear brands designing fluid dresses, slip skirts, and relaxed co-ord sets constantly weigh three cellulose staples: viscose rayon, lyocell (often searched as tender lyocell or Tencel), and combed cotton. Though all three derive from plant cellulose, their moisture behavior, crease profile, and production cost behave very differently on the cutting table.
+
+Viscose rayon (110–155 GSM) offers silky fluidity, cool skin touch, and intense color saturation for vibrant prints at accessible wholesale price points. It excels in bias-cut dresses, flowy skirts, and shirt-dresses where graceful movement matters most. Its key watchout is wet-strength: viscose weakens when soaked and can shrink 5%–8% if washed hot, so gentle cold-water care labels and pre-wash testing are mandatory before grading patterns.
+
+Lyocell / Tencel (120–170 GSM) represents a closed-loop upgrade over conventional viscose, spinning wood pulp with recyclable non-toxic solvents. It delivers stronger wet durability, subtle peach-skin softness, refined matte luster, and lower shrinkage (typically 2%–4%), making it popular among higher-tier sustainable labels and export buyers looking to buy tender lyocell alternatives without synthetic sheen.
+
+Combed cotton (100–145 GSM poplin or cambric) trades liquid fluidity for crisp structure, effortless washability, and low maintenance. It holds sharp gathers, tiered ruffles, pintucks, and button plackets far better than slippery regenerated cellulose fabrics.
+
+At Mithila Enterprises, apparel brands can source fluid viscose rayon, blended modal, and combed cotton strictly wholesale — choosing between production fresh rolls and discounted export surplus stock lots at a 20-meter MOQ, dispatched within 48 hours from TA-106, Okhla Estate Marg, New Delhi.`
+  },
+  {
+    slug: 'how-much-velvet-tweed-wool-fabric-winter-cutting-chart',
+    title: 'How Much Velvet, Tweed & Wool Fabric for a Sherwani, Blazer, or Overcoat? (Winter Cutting Chart)',
+    date: 'Dec 28, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Master winter meterage planning on 58-inch wide rolls: exact fabric consumption for men’s blazers, Nehru jackets, overcoats, sherwanis, and bridal lehengas — factoring pile nap & check matching.',
+    coverImage: '/images/fabrics/tweed.png',
+    content: `Winter and wedding fabrics — cotton velvet, Harris tweed, merino wool, and jumbo corduroy — cost significantly more per meter than basic cotton shirting. Miscalculating cutting consumption by even 25 cm per garment quickly erodes manufacturing margins across a 20m wholesale roll or a 200m factory run.
+
+Unlike flat plain-weave shirting, winter fabrics impose two extra layout constraints: directional nap (velvet, corduroy, suede, brushed wool) and pattern repeat matching (herringbone, windowpane checks, houndstooth). Every garment panel must be laid in a single direction, eliminating tight head-to-toe interlocking on the marker.
+
+Baseline wholesale cutting estimates on full 56–58 inch wide rolls (sizes M–L, add 10%–15% for XL+ or bold check matching):
+1. Nehru Jacket / Waistcoat: 1.4m – 1.6m (cotton velvet or tweed).
+2. Men's Single-Breasted Blazer: 1.9m – 2.2m (Harris tweed or merino wool).
+3. Double-Breasted Blazer / Bandhgala: 2.2m – 2.5m.
+4. Full Two-Piece Suit: 3.1m – 3.5m (worsted merino wool).
+5. Knee-Length Tailored Overcoat: 2.8m – 3.2m (heavy wool tweed 420–480 GSM).
+6. Structured Sherwani: 3.0m – 3.5m (cotton velvet or brocade wool blend).
+7. Flared Bridal Lehenga (without dupatta): 4.5m – 6.0m depending on kali flare and waist sizing.
+
+For wholesale planning with a 20-meter MOQ, one 20m roll of 58-inch tweed yields roughly 9 to 10 blazers or 12 to 13 Nehru jackets — enough to validate a winter capsule drop before committing to 100m+ bulk bolts. Mithila Enterprises dispatches both production fresh rolls and wholesale surplus lots within 48 hours from New Delhi with GST 5% invoicing.`
+  },
+  {
+    slug: 'plaid-flannel-shirt-fabric-guide-india',
+    title: 'Plaid Flannel Shirt Fabric Guide: Weight, Brushed Finish & Wholesale Sourcing in India',
+    date: 'Dec 30, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'How to specify plaid flannel shirt fabric for autumn/winter brands: single vs double-brushed cotton, yarn-dyed checks vs printed flannel, GSM targets, shrinkage, and MOQ 20m wholesale supply.',
+    coverImage: '/images/fabrics/flannel.png',
+    content: `Plaid flannel overshirts and brushed winter button-downs remain evergreen bestsellers across Indian D2C streetwear, collegewear, and export casualwear lines. Yet buyers ordering flannel shirt fabric online frequently confuse cheap rotary-printed flannel with true yarn-dyed brushed cotton — a mistake that shows up immediately in dull reverse seams and post-wash fading.
+
+Always prioritize yarn-dyed plaid flannel over surface-printed checks for premium apparel. In yarn-dyed fabric, warp and weft threads are dyed before weaving, so the tartan or buffalo check looks crisp and identical on both sides of the cloth — essential for rolled sleeves, open overshirt collars, and unlined hems.
+
+Brushing determines warmth and pilling behavior. Single-brushed flannel feels crisp and breathable at 140–170 GSM, ideal for everyday button-downs worn indoors or layered under sweaters. Double-brushed flannel (180–240 GSM) raises a plush, insulating nap on both faces, creating the substantial hand-feel expected in heavyweight winter shackets and heritage overshirts.
+
+Because brushed cotton undergoes minimal chemical resin locking, expect 3%–5% lengthwise relaxation shrinkage during initial laundering. Factor a clean pre-wash buffer into bulk marker planning and specify colorfast reactive dyes to prevent dark navy or crimson checks from bleeding into cream warp grounds.
+
+Mithila Enterprises supplies plaid and solid brushed flannel strictly wholesale — both production fresh fabric rolls and export surplus stock lots at a 20-meter MOQ. Every order ships within 48 hours from TA-106, Okhla Estate Marg, New Delhi with statutory GST 5% invoices and 14-day uncut returns.`
+  },
+  {
+    slug: 'suede-micro-suede-fabric-wholesale-guide-india',
+    title: 'Suede & Micro-Suede Fabric Buying Guide: Jackets, Upholstery & Wholesale MOQ in India',
+    date: 'Jan 1, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Evaluate micro-suede and faux-suede fabric rolls for bomber jackets, overshirts, footwear trims, and commercial upholstery: Martindale abrasion, GSM weight, care, and MOQ 20m wholesale pricing.',
+    coverImage: '/images/fabrics/suede.png',
+    content: `Matte, velvety micro-suede (faux suede) gives fashion and interior brands the tactile luxury of brushed leather without animal-hide sourcing costs, irregular skin shapes, or high cutting waste. Supplied on uniform 54–58 inch rolls, micro-suede allows predictable marker efficiency for both apparel factories and furniture workshops.
+
+For apparel applications — bomber jackets, safari overshirts, western fringe jackets, and structured skirts — target 180–260 GSM micro-suede with soft drape and minimal stiffness. Unlined overshirts benefit from double-faced bonded suede, where both sides show a neat matte finish that eliminates the need for separate satin lining.
+
+For commercial upholstery, accent chairs, headboard panels, and automotive interiors, step up to heavy 320–450 GSM backed micro-suede rated above 35,000 Martindale abrasion cycles. Stain-resistant finishes help hospitality and home-furnishing clients maintain clean surfaces with simple damp-cloth wiping rather than specialist leather conditioning.
+
+Because micro-suede displays subtle directional "writing effect" (shade shifts when brushed with or against the nap), keep every pattern panel aligned identically on the cutting table and press only from the reverse side using a protective pressing cloth. Mithila Enterprises supplies production fresh micro-suede rolls and wholesale surplus lots at a 20-meter MOQ with GST 5% invoicing and 48-hour dispatch from New Delhi.`
+  },
+  {
+    slug: '2027-indian-fashion-label-fabric-sourcing-calendar',
+    title: '2027 Indian Fashion Label Fabric Sourcing Calendar: Linen, GOTS Organic Cotton & Winter Bolts',
+    date: 'Jan 3, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Plan your 2027 seasonal procurement like an export house: when to book pure linen, GOTS certified organic cotton, viscose resortwear, and winter tweed/velvet/sherpa rolls (MOQ 20m).',
+    coverImage: '/images/blog_handloom.png',
+    content: `Fast-growing Indian fashion labels rarely lose sales because of weak designs — they lose sales because high-demand fabrics sell out mid-season or arrive weeks after the retail launch window. Building a disciplined 2027 fabric sourcing calendar ensures your studio locks in production fresh rolls and opportunistic export surplus stock lots before peak price surges.
+
+Q1 (January – March): Summer & Resortwear Booking. Secure 40 Lea and 60 Lea pure linen (including European/Irish-spec flax), combed cotton poplin and cambric, fluid viscose rayon, and lyocell rolls. Demand spikes sharply across February–April as domestic labels and export houses ship spring/summer shirting and co-ord drops. Locking in 20m–100m+ fresh rolls early guarantees dye-lot consistency for mid-season reorders.
+
+Q2 (April – June): Sustainable & Monsoon Core. This is the optimal window for GOTS certified organic cotton manufacturers India partnerships and long-staple organic cotton suppliers in India planning autumn trans-seasonal basics, twill chinos, and kids' apparel lines. Lead times for Transaction Certificates (TC) and custom vat dye lab-dips (100m MOQ) run smoother before festive mill congestion begins.
+
+Q3 (July – September): Festive & Winter Pre-Book. Reserve matte cotton velvet, Harris tweed, merino & worsted wool suiting, pinwale/jumbo cord corduroy, plaid flannel, and high-loft sherpa fleece. Peak October–December wholesale demand often drains popular jewel tones (wine, emerald, navy) and winter herringbone checks.
+
+Q4 (October – December): Fast Replenishment & Surplus Opportunities. Use wholesale export surplus lots to launch quick limited-edition holiday capsules, Nehru jackets, and winter clearance drops without tying up capital in 500m mill commitments.
+
+Mithila Enterprises partners year-round with independent labels, boutiques, and garment manufacturers as a wholesale-only supplier of production fresh fabric rolls and verified export surplus stock lots — with a low 20-meter MOQ, GST 5% invoicing (CGST Rule 46), 14-day uncut returns, and 48-hour dispatch from TA-106, Okhla Estate Marg, Alaknanda, New Delhi - 110019.`
+  },
 ];
 
 export function getAllPosts(): BlogPost[] {
-  return blogPosts;
+  return [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

@@ -12,7 +12,7 @@ export default function StructuredData() {
     url: siteUrl,
     logo: `${siteUrl}/images/logo.png`,
     description:
-      'India’s premier artisan fabric wholesaler and luxury textile house. Specializing in pure linen, organic cotton, viscose, velvet, and handwoven textiles inspired by Madhubani cultural art.',
+      'Wholesale-only fabric supplier in New Delhi offering fresh continuous fabric rolls and export surplus stock lots at wholesale prices. Pure linen, organic cotton, tweed, merino wool, velvet, corduroy, and fleece. MOQ 20 meters with GST 5% invoicing.',
     telephone: '+91-9818555220',
     email: 'mithlaenterprises11@gmail.com',
     address: {
@@ -62,7 +62,7 @@ export default function StructuredData() {
     logo: `${siteUrl}/images/logo.png`,
     image: `${siteUrl}/images/logo.png`,
     description:
-      'Premium wholesale cotton and linen fabrics inspired by Madhubani art. Fractional meterage cuts and bulk bolt yardage for designers.',
+      'Wholesale fresh fabric rolls and export surplus stock lots at wholesale prices. Minimum order quantity (MOQ) 20 meters per variant.',
     telephone: '+91-9818555220',
     priceRange: '₹₹',
     address: {

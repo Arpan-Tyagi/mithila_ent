@@ -28,22 +28,22 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Mithila Enterprises | Premium Handloom Cotton, Linen & Luxury Textiles",
+    default: "Mithila Enterprises | Production Fresh & Wholesale Surplus Fabric Rolls (MOQ 20m)",
     template: "%s | Mithila Enterprises",
   },
   description:
-    "India's premier artisan fabric wholesaler and D2C textile destination. Certified pure linen, organic cotton, viscose, velvet, wool, and handwoven fabrics inspired by Madhubani heritage. Custom fractional meterage cuts and tiered wholesale supply.",
+    "Delhi wholesale fabric supplier for fresh continuous rolls and export surplus stock lots at mill prices. Pure linen, organic cotton, Harris tweed, merino wool, velvet & corduroy. MOQ 20m. GST 5% invoicing.",
   keywords: [
-    "pure linen fabric India",
+    "wholesale fabric rolls India",
+    "export surplus fabric wholesale Delhi",
+    "fresh fabric roll supplier",
+    "surplus fabric stock lots",
+    "MOQ 20m wholesale fabric",
+    "pure linen fabric wholesale India",
     "wholesale cotton fabric Delhi",
-    "handloom textiles India",
-    "Madhubani art fabric",
-    "organic cotton meterage",
-    "luxury fabrics online",
-    "velvet fabric supplier",
-    "tweed and wool fabrics India",
-    "textile wholesaler Okhla Gandhi Nagar",
-    "sustainable fabric manufacturer"
+    "harris tweed fabric India",
+    "merino wool fabric wholesale India",
+    "textile wholesaler Okhla Gandhi Nagar"
   ],
   authors: [{ name: "Mithila Enterprises" }],
   creator: "Mithila Enterprises",

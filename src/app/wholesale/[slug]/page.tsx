@@ -25,7 +25,7 @@ export async function generateMetadata({
   const url = `${siteUrl}/wholesale/${slug}`;
 
   return {
-    title: category.metaTitle,
+    title: category.metaTitle.replace(/\s*\|\s*Mithila Enterprises\s*$/i, ''),
     description: category.metaDescription,
     keywords: category.targetKeywords,
     alternates: {
@@ -84,10 +84,10 @@ export default async function WholesaleCategoryPage({
     telephone: '+91-9818555220',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'F-12, Okhla Phase-II',
+      streetAddress: 'TA-106, Okhla Estate Marg, Tughlakabad Extension, Alaknanda',
       addressLocality: 'New Delhi',
       addressRegion: 'Delhi',
-      postalCode: '110020',
+      postalCode: '110019',
       addressCountry: 'IN',
     },
     geo: {
@@ -130,7 +130,7 @@ export default async function WholesaleCategoryPage({
               B2B Roll Procurement
             </span>
             <span className="px-3 py-1 bg-[var(--charcoal-ink)] text-white rounded-sm">
-              Atelier: F-12 Okhla Phase-II, New Delhi
+              Warehouse: TA-106, Okhla Estate Marg, New Delhi
             </span>
             <span className="px-3 py-1 bg-neutral-200 text-zinc-800 rounded-sm">
               GSTIN: 07AGUPM2548P1ZH
@@ -159,7 +159,7 @@ export default async function WholesaleCategoryPage({
               href={`/category/${category.relatedCategorySlug}`}
               className="inline-flex items-center gap-2 px-6 py-3 bg-white border-2 border-[var(--charcoal-ink)] text-[var(--charcoal-ink)] text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-neutral-100 transition-all"
             >
-              Order Sample / Retail Meterage &rarr;
+              Browse Fresh &amp; Surplus Stock &rarr;
             </Link>
           </div>
         </header>
@@ -171,9 +171,9 @@ export default async function WholesaleCategoryPage({
               Minimum Order Qty
             </span>
             <span className="font-serif font-bold text-lg text-[var(--charcoal-ink)]">
-              50 Meters
+              20 Meters
             </span>
-            <span className="block text-[10px] text-zinc-600 mt-1">Continuous Bolt Thaan</span>
+            <span className="block text-[10px] text-zinc-600 mt-1">Fresh Rolls &amp; Surplus Lots</span>
           </div>
 
           <div className="p-5 bg-white border-2 border-[var(--charcoal-ink)] shadow-[3px_3px_0_var(--charcoal-ink)] rounded-sm">

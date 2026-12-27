@@ -67,8 +67,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.3,
     },
     {
+      url: `${baseUrl}/remnants`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/legal/shipping-returns`,
-      lastModified: new Date('2026-01-09'),
+      lastModified: new Date('2026-05-23'),
       changeFrequency: 'monthly',
       priority: 0.4,
     },

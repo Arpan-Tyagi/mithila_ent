@@ -1,6 +1,6 @@
 # Mithila Enterprises
 
-> India's premier wholesale and D2C artisan textile house, engineering certified pure linen, organic cotton, viscose, velvet, corduroy, and heritage handloom fabrics inspired by traditional Madhubani art.
+> Wholesale-only textile supplier in New Delhi selling fresh continuous fabric rolls and export surplus fabric stock lots at wholesale prices. Minimum Order Quantity (MOQ): 20 meters per variant.
 
 ## Organization Identity
 - **Business Name:** Mithila Enterprises
@@ -11,29 +11,37 @@
 - **Direct Phone / WhatsApp:** +91 9818555220
 - **Official Inquiries:** mithlaenterprises11@gmail.com
 
-## Core Capabilities & Ordering Model
-- **Fractional Meterage (D2C):** Purchase continuous cut yardage in 0.5-meter increments starting from 1 meter. Single continuous bolt cut guaranteed.
-- **Wholesale Procurement (B2B):** Tiered volume pricing for independent fashion labels, tailoring ateliers, boutique designers, and garment exporters. Minimum Order Quantity (MOQ): 50 yards per textile variant. Custom dye runs available with a 100-yard MOQ.
-- **Swatch Recovery Credit:** Swatch sample purchases earn account credit redeemable against subsequent bulk bolt orders.
-- **Statutory Compliance:** Enforces GST 2.0 (flat 5% textiles under Ch. 50–60), CGST Rule 46 compliant tax invoices, and Section 34 credit notes.
+## Core Capabilities & Wholesale Ordering Model
+- **Wholesale-Only Supply:** We sell exclusively in wholesale quantities — both **fresh continuous fabric rolls** and **verified export/mill surplus fabric lots** — at direct wholesale prices.
+- **Minimum Order Quantity (MOQ):** 20 meters per textile variant (fresh rolls & surplus lots). Custom dye runs available with a 100-meter MOQ.
+- **Returns & Dispatch:** Domestic orders dispatched within 48 hours of payment verification. Returns accepted within 14 days of delivery for uncut, unwashed, and unaltered fabric (custom dye runs and clearly marked final-sale surplus lots excluded).
+- **Swatch Recovery Credit:** Swatch sample kits earn account credit redeemable against wholesale roll orders.
+- **Statutory Compliance:** GST 2.0 (flat 5% textiles under Ch. 50–60), CGST Rule 46 compliant tax invoices, and Section 34 credit notes.
 
-## Product Archive & Textile Specializations
-1. **Pure Linen:** 100% natural flax fibers, Belgian & Indian weave variants, high breathability, crisp tactile drape, anti-static, naturally antimicrobial.
-2. **Organic Cotton:** GOTS-certified Indian extra-long staple (ELS) cotton, breathable plain and printed weaves, zero synthetic pesticides.
-3. **Viscose & Rayon:** Micro-modal and fluid viscose blends offering high-density drape and vibrant dye retention.
-4. **Flannel:** Double-brushed cotton and wool flannel variants engineered for thermal comfort and soft hand-feel.
-5. **Corduroy:** Durable pinwale, standard wale, and wide-wale ribbed corduroy for outerwear and structured apparel.
-6. **Twill:** High-tenacity diagonal weave fabrics crafted for tear resistance, chinos, and military-standard workwear.
-7. **Suede:** Dense micro-fiber suede with luxurious matte finish and abrasion resistance.
-8. **Velvet:** Heavy pile velvet woven for deep light absorption, tactile warmth, and rich jewel tones.
-9. **Virgin Wool:** Natural thermal insulation with natural crimp memory for winter coats, jackets, and suiting.
-10. **Fleece:** High-loft moisture-resistant thermal fleece.
-11. **Tweed:** Heavyweight textured wool tweed crafted for regional outerwear and structured blazers.
+## Product Archive & Wholesale Categories
+1. **Pure Linen & Irish Linen:** 100% natural flax rolls (40, 60, 80 Lea), wholesale & surplus lots.
+2. **Organic & Combed Cotton:** GOTS-certified Indian cotton, poplin, cambric, and shirting rolls.
+3. **Tweed & Harris Tweed:** Heavyweight wool tweed and herringbone suiting/blazer bolts.
+4. **Wool & Merino Wool:** Virgin wool, worsted wool, and merino suiting rolls.
+5. **Fleece & Sherpa Fleece:** High-loft thermal fleece and sherpa fleece winter rolls.
+6. **Velvet & Cotton Velvet:** Heavy pile cotton velvet and festive blazer/lehenga rolls.
+7. **Corduroy:** Pinwale (14-wale) and wide-wale / jumbo cord (6-wale) cotton corduroy rolls.
+8. **Flannel:** Double-brushed cotton and plaid flannel shirting rolls.
+9. **Twill:** High-tenacity diagonal weave twill for chinos, workwear, and overshirts.
+10. **Suede:** Dense micro-fiber suede rolls for jackets and upholstery.
+11. **Viscose & Rayon:** Fluid viscose, rayon, and lyocell rolls for dresses and resortwear.
 
 ## Key Web Pages
-- Storefront Catalog: https://www.mithilaenterprises.co.in/shop
-- Artisan Heritage & Weavers: https://www.mithilaenterprises.co.in/about
+- Wholesale Catalog: https://www.mithilaenterprises.co.in/shop
+- Surplus & End-of-Roll Lots: https://www.mithilaenterprises.co.in/remnants
+- Swatch Kits: https://www.mithilaenterprises.co.in/swatches
 - Wholesale Registration: https://www.mithilaenterprises.co.in/wholesale
-- Contact & Inquiries: https://www.mithilaenterprises.co.in/contact
+- Pure Linen Wholesale: https://www.mithilaenterprises.co.in/wholesale/linen-fabric
+- Cotton Wholesale: https://www.mithilaenterprises.co.in/wholesale/cotton-fabric
+- Organic Cotton Wholesale: https://www.mithilaenterprises.co.in/wholesale/organic-cotton
+- Corduroy Wholesale: https://www.mithilaenterprises.co.in/wholesale/corduroy-fabric
+- Delhi Sourcing Hub: https://www.mithilaenterprises.co.in/wholesale/delhi-sourcing
+- About & Heritage: https://www.mithilaenterprises.co.in/about
+- Contact & Warehouse: https://www.mithilaenterprises.co.in/contact
 - The Weaver's Journal (Blog): https://www.mithilaenterprises.co.in/blog
 - Sitemap: https://www.mithilaenterprises.co.in/sitemap.xml

@@ -13,16 +13,16 @@ import { getSiteUrl } from '@/lib/site-url';
 export const revalidate = 3600; // ISR cache for 1 hour
 
 export const metadata: Metadata = {
-  title: 'Buy Premium Artisan Fabrics Online | Wholesale & Retail Meterage',
+  title: 'Production Fresh & Wholesale Surplus Fabric Rolls (MOQ 20m)',
   description:
-    'Explore our curated archive of luxury textiles: pure linen, organic cotton, corduroy, wool, velvet, flannel, and twill. Fractional meterage from 0.5m, continuous single-bolt yardage, and tiered wholesale supply.',
+    'Shop wholesale fresh continuous fabric rolls and export surplus stock lots at mill prices. Pure linen, organic cotton, Harris tweed, merino wool, velvet, corduroy & fleece. MOQ 20 meters. GST 5% invoicing.',
   alternates: {
     canonical: `${getSiteUrl()}/shop`,
   },
   openGraph: {
-    title: 'Buy Premium Artisan Fabrics Online | Mithila Enterprises',
+    title: 'Production Fresh & Wholesale Surplus Fabric Rolls (MOQ 20m)',
     description:
-      'Curated archive of luxury textiles: pure linen, organic cotton, corduroy, wool, velvet, flannel, and twill. Fractional meterage and wholesale supply.',
+      'Wholesale fresh fabric rolls and export surplus stock lots: pure linen, organic cotton, tweed, wool, velvet, corduroy & fleece. MOQ 20m.',
     url: `${getSiteUrl()}/shop`,
   },
 };

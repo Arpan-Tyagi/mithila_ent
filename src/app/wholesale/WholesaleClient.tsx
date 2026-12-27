@@ -96,11 +96,11 @@ export default function WholesaleClient() {
                 </li>
                 <li className="flex items-start">
                   <span className="text-[var(--madder-red)] mr-3 font-bold">02.</span>
-                  The Minimum Order Quantity (MOQ) is 50 yards per specific textile variant.
+                  The Minimum Order Quantity (MOQ) is 20 meters per textile variant (fresh fabric rolls or surplus lots).
                 </li>
                 <li className="flex items-start">
                   <span className="text-[var(--madder-red)] mr-3 font-bold">03.</span>
-                  Custom dye runs require a separate consultation and a 100-yard MOQ.
+                  Custom dye runs require a separate consultation and a 100-meter MOQ.
                 </li>
               </ul>
             </div>
@@ -211,7 +211,7 @@ export default function WholesaleClient() {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
                   Pure Flax Bast Fiber
                 </span>
-                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 50m</span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
               </div>
               <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
                 Pure Linen Fabric Rolls &rarr;
@@ -229,7 +229,7 @@ export default function WholesaleClient() {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
                   Combed &amp; Handloom
                 </span>
-                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 50m</span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
               </div>
               <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
                 Cotton Fabric Wholesale Delhi &rarr;
@@ -247,7 +247,7 @@ export default function WholesaleClient() {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
                   GOTS Certified
                 </span>
-                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 50m</span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
               </div>
               <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
                 GOTS Organic Cotton Bulk &rarr;
@@ -265,13 +265,67 @@ export default function WholesaleClient() {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
                   Heavy Outerwear Pile
                 </span>
-                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 50m</span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
               </div>
               <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
                 Corduroy Fabric Wholesale &rarr;
               </h4>
               <p className="font-sans text-xs text-zinc-600 mt-2 leading-relaxed">
                 100% cotton pinwale (14-wale) and chunky wide-wale (6-wale) rolls for winter jackets, trousers, and streetwear.
+              </p>
+            </Link>
+
+            <Link
+              href="/wholesale/tweed-fabric"
+              className="p-6 bg-white border-2 border-[var(--charcoal-ink)] shadow-[4px_4px_0_var(--charcoal-ink)] rounded-sm hover:-translate-y-1 transition-all group"
+            >
+              <div className="flex justify-between items-center mb-3">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
+                  Winter Tailoring
+                </span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
+              </div>
+              <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
+                Harris Tweed &amp; Wool Tweed &rarr;
+              </h4>
+              <p className="font-sans text-xs text-zinc-600 mt-2 leading-relaxed">
+                Herringbone, barleycorn, and check tweed rolls (320–480 GSM) for winter blazers, overcoats, and Nehru jackets.
+              </p>
+            </Link>
+
+            <Link
+              href="/wholesale/wool-fabric"
+              className="p-6 bg-white border-2 border-[var(--charcoal-ink)] shadow-[4px_4px_0_var(--charcoal-ink)] rounded-sm hover:-translate-y-1 transition-all group"
+            >
+              <div className="flex justify-between items-center mb-3">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
+                  Formal Suiting
+                </span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
+              </div>
+              <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
+                Merino &amp; Worsted Wool &rarr;
+              </h4>
+              <p className="font-sans text-xs text-zinc-600 mt-2 leading-relaxed">
+                High-twist merino and worsted wool suiting rolls (240–360 GSM) in navy, charcoal, taupe, and espresso.
+              </p>
+            </Link>
+
+            <Link
+              href="/wholesale/velvet-fleece"
+              className="p-6 bg-white border-2 border-[var(--charcoal-ink)] shadow-[4px_4px_0_var(--charcoal-ink)] rounded-sm hover:-translate-y-1 transition-all group"
+            >
+              <div className="flex justify-between items-center mb-3">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
+                  Festive &amp; Outerwear
+                </span>
+                <span className="text-xs font-mono font-bold text-zinc-500">MOQ 20m</span>
+              </div>
+              <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
+                Cotton Velvet &amp; Sherpa Fleece &rarr;
+              </h4>
+              <p className="font-sans text-xs text-zinc-600 mt-2 leading-relaxed">
+                Matte cotton velvet for lehengas/blazers and high-loft sherpa fleece for jackets, hoodies, and winter linings.
               </p>
             </Link>
 
@@ -283,7 +337,7 @@ export default function WholesaleClient() {
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
                   Delhi Cluster Guide
                 </span>
-                <span className="text-xs font-mono font-bold text-zinc-500">F-12 Okhla Phase-II</span>
+                <span className="text-xs font-mono font-bold text-zinc-500">TA-106, Okhla Estate Marg</span>
               </div>
               <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors">
                 Delhi Textile Sourcing: Okhla Atelier &amp; Warehouse &rarr;

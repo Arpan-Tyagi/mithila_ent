@@ -122,7 +122,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         '@type': 'MerchantReturnPolicy',
         applicableCountry: 'IN',
         returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 10,
+        merchantReturnDays: 14,
         returnMethod: 'https://schema.org/ReturnByMail',
         returnFees: 'https://schema.org/FreeReturn',
       },
@@ -305,7 +305,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   <span className="group-open:rotate-180 transition-transform">▼</span>
                 </summary>
                 <div className="pt-4 font-sans text-xs opacity-70 leading-relaxed text-justify">
-                  Dispatch within 48 hours. Returns accepted within 7 days of delivery if the fabric is uncut and unwashed. Custom Jamdani orders may take up to 3 weeks for dispatch.
+                  Dispatch within 48 hours. Returns accepted within 14 days of delivery if the fabric roll/piece is uncut, unwashed, and unaltered. Custom dye runs and final-sale wholesale surplus lots may carry separate inspection terms.
                 </div>
               </details>
             </div>

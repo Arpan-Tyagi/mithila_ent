@@ -25,7 +25,7 @@ export async function generateMetadata({
 
   const siteUrl = getSiteUrl();
   const url = `${siteUrl}/blog/${slug}`;
-  const title = `${post.title} | The Weaver's Journal`;
+  const title = post.title;
   const description = post.excerpt;
   const imageUrl = post.coverImage.startsWith('http')
     ? post.coverImage
@@ -72,33 +72,51 @@ export default async function BlogPostPage({
   const allPosts = getAllPosts();
   const relatedPosts = allPosts
     .filter((p) => p.slug !== post.slug)
+    .sort((a, b) => Number(b.category === post.category) - Number(a.category === post.category))
     .slice(0, 3);
 
   const paragraphs = post.content.split('\n\n');
 
   // Detect relevant category for commercial conversion targeting
   const getTargetCategory = (s: string) => {
+    if (s.includes('harris-tweed')) return { slug: 'harris-tweed', name: 'Harris Tweed' };
+    if (s.includes('merino')) return { slug: 'merino-wool', name: 'Merino Wool' };
+    if (s.includes('sherpa')) return { slug: 'sherpa-fleece', name: 'Sherpa Fleece' };
+    if (s.includes('cotton-velvet')) return { slug: 'cotton-velvet', name: 'Cotton Velvet' };
     if (s.includes('linen')) return { slug: 'linen', name: 'Pure Linen' };
     if (s.includes('cotton') || s.includes('handloom') || s.includes('indigo'))
       return { slug: 'cotton', name: 'Organic & Handloom Cotton' };
     if (s.includes('twill') || s.includes('shirting'))
       return { slug: 'twill', name: 'Cotton Twill' };
-    if (s.includes('corduroy'))
+    if (s.includes('corduroy') || s.includes('cord'))
       return { slug: 'corduroy', name: 'Ribbed Corduroy' };
     if (s.includes('velvet'))
       return { slug: 'velvet', name: 'Luxury Velvet' };
-    if (s.includes('tweed') || s.includes('wool'))
+    if (s.includes('tweed'))
       return { slug: 'tweed', name: 'Wool Tweed' };
-    return { slug: 'linen', name: 'Artisan Textiles' };
+    if (s.includes('wool'))
+      return { slug: 'wool', name: 'Wool Fabric' };
+    if (s.includes('flannel'))
+      return { slug: 'flannel', name: 'Brushed Flannel' };
+    if (s.includes('fleece'))
+      return { slug: 'fleece', name: 'Thermal Fleece' };
+    if (s.includes('suede'))
+      return { slug: 'suede', name: 'Micro-Suede' };
+    if (s.includes('viscose') || s.includes('rayon') || s.includes('lyocell'))
+      return { slug: 'viscose', name: 'Viscose & Rayon' };
+    return { slug: 'linen', name: 'Wholesale Fabrics' };
   };
 
   const targetCategory = getTargetCategory(post.slug);
+  const parsedDate = Date.parse(post.date);
+  const isoDate = Number.isNaN(parsedDate) ? undefined : new Date(parsedDate).toISOString();
 
   const articleLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: post.title,
     description: post.excerpt,
+    ...(isoDate ? { datePublished: isoDate, dateModified: isoDate } : {}),
     image: post.coverImage.startsWith('http') ? post.coverImage : `${siteUrl}${post.coverImage}`,
     author: {
       '@type': 'Organization',
@@ -235,10 +253,10 @@ export default async function BlogPostPage({
                         Shop {targetCategory.name} by Meter &rarr;
                       </Link>
                       <Link
-                        href="/shop"
+                        href="/swatches"
                         className="inline-flex items-center justify-center px-5 py-2.5 bg-white border-2 border-[var(--charcoal-ink)] text-[var(--charcoal-ink)] text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-neutral-100 transition-colors text-center"
                       >
-                        Order Swatch Kit (₹99)
+                        Order Swatch Kit
                       </Link>
                     </div>
                   </div>
@@ -268,17 +286,17 @@ export default async function BlogPostPage({
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <span className="text-[10px] font-bold uppercase tracking-widest text-[var(--madder-red)]">
-                    Retail &amp; Bespoke
+                    Fresh Rolls
                   </span>
                   <span className="text-xs font-bold bg-neutral-100 text-zinc-800 px-2.5 py-0.5 rounded border border-neutral-200">
-                    From 0.5m Cuts
+                    MOQ 20 Meters
                   </span>
                 </div>
                 <h4 className="font-serif italic text-xl font-bold text-[var(--charcoal-ink)]">
-                  Buy by the Meter Online
+                  Wholesale Fresh Fabric Rolls
                 </h4>
                 <p className="font-sans text-xs text-zinc-600 leading-relaxed">
-                  Continuous fractional meterage cut directly from single bolts. Zero remnant splices, verified Lea/GSM specifications, and fast dispatch across India within 24 hours.
+                  Continuous wholesale fabric rolls cut at wholesale prices with a 20m MOQ. Verified Lea/GSM specs, GST 5% invoicing, and dispatch across India within 48 hours.
                 </p>
               </div>
               <div className="pt-6 mt-4 border-t border-neutral-100">
@@ -299,14 +317,14 @@ export default async function BlogPostPage({
                     B2B &amp; Factory Supply
                   </span>
                   <span className="text-xs font-bold bg-white/10 text-white px-2.5 py-0.5 rounded border border-white/20">
-                    50m+ Roll MOQ
+                    20m+ MOQ
                   </span>
                 </div>
                 <h4 className="font-serif italic text-xl font-bold text-white">
-                  Wholesale Rolls &amp; Custom Dyes
+                  Surplus Lots &amp; Bulk Rolls
                 </h4>
                 <p className="font-sans text-xs text-zinc-300 leading-relaxed">
-                  Supplying garment export houses, fashion labels, and boutique studios with certified single-bolt thaans, custom vat dye lots, and GST 2.0 compliant invoices from our Okhla warehouse.
+                  Export surplus fabric stock lots and bulk fresh rolls at wholesale prices with GST 2.0 compliant invoices from our TA-106 Okhla Estate Marg warehouse.
                 </p>
               </div>
               <div className="pt-6 mt-4 border-t border-white/10 flex flex-col sm:flex-row gap-2.5">

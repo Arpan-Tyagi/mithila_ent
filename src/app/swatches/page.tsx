@@ -6,7 +6,7 @@ import SwatchKitClient from './SwatchKitClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Swatch Kit | Mithila Enterprises',
+  title: 'Wholesale Swatch Kit',
   description: 'Order fabric swatches to check colour and hand-feel. The kit price comes back as credit on your first fabric order.',
   robots: { index: false, follow: true },
 };

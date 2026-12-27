@@ -243,5 +243,89 @@ export const fabricData: Record<string, FabricDetails> = {
       'High-fashion women\'s jackets and skirts'
     ],
     fashionTrends: 'Tweed frequently resurfaces in fashion through the "Dark Academia" aesthetic and the continuous revival of heritage tailoring. Modern tailoring has seen a shift toward softer, lighter tweeds that maintain the visual texture of the fabric without the historical stiffness. In women\'s fashion, the cropped, boxy Chanel-style tweed jacket remains a timeless symbol of elegance, continuously reinterpreted by modern luxury houses.'
+  },
+  'harris-tweed': {
+    slug: 'harris-tweed',
+    name: 'Harris Tweed',
+    heroDescription: 'Heavyweight virgin wool tweed in herringbone, barleycorn, and check weaves. Supplied as production fresh fabric rolls and wholesale surplus stock lots (MOQ 20m) for winter blazers, overcoats, and structured outerwear.',
+    howItsMade: 'Spun from dyed pure virgin wool fibers blended before spinning to create rich multi-tone heather flecks. Woven in dense twill, herringbone, and houndstooth structures and finished for weather resistance and structural body.',
+    whereItsMade: 'Inspired by the classic Outer Hebrides weaving heritage of Scotland and stocked in New Delhi at TA-106, Okhla Estate Marg for rapid pan-India wholesale dispatch.',
+    history: 'Prized since the 19th century for country sport coats, overcoats, and heritage menswear, Harris-style tweed remains the gold standard for durable, cold-weather tailoring across India and export markets.',
+    benefits: [
+      'Dense virgin wool weave resists wind, abrasion, and light moisture',
+      'Holds crisp blazer lapels and structured overcoat silhouettes',
+      'Available in production fresh rolls and wholesale surplus lots (MOQ 20m)',
+      'Rich yarn-dyed herringbone and check depth without surface fading'
+    ],
+    useCases: [
+      'Winter blazers, Nehru jackets, and sport coats',
+      'Tailored overcoats and structured capes',
+      'Heritage trousers, skirts, and waistcoats',
+      'Flat caps, bags, and luxury accent upholstery'
+    ],
+    fashionTrends: 'Demand for Harris Tweed fabric in India peaks across October to February for bespoke blazers, winter weddings, and export outerwear lines. Brands favor earthy olive, charcoal herringbone, and camel checks in 340–480 GSM weights.'
+  },
+  'sherpa-fleece': {
+    slug: 'sherpa-fleece',
+    name: 'Sherpa Fleece',
+    heroDescription: 'High-loft, sheep-wool-inspired thermal pile fleece engineered for winter jackets, hoodies, linings, and home throws. Available in production fresh rolls and wholesale surplus stock lots (MOQ 20m).',
+    howItsMade: 'Knitted from soft synthetic or cotton-blend yarns and heavily brushed on one or both sides to produce dense, curly air-trapping tufts that mimic natural shearling warmth at a fraction of the weight.',
+    whereItsMade: 'Produced in modern circular knitting and finishing mills and fulfilled wholesale from our Okhla Estate Marg, New Delhi warehouse with 48-hour dispatch.',
+    history: 'Developed as a lightweight, washable, cruelty-free alternative to sheepskin shearling, sherpa fleece became a winter staple for outdoor apparel, streetwear, and cozy loungewear brands worldwide.',
+    benefits: [
+      'Superior warmth-to-weight thermal loft for cold climates',
+      'Quick-drying, easy-care, and resistant to pilling in heavy grades',
+      'Available in production fresh rolls and wholesale surplus lots (MOQ 20m)',
+      'Ideal for both outer shells and bonded winter jacket linings'
+    ],
+    useCases: [
+      'Sherpa-lined denim jackets, vests, and winter coats',
+      'Half-zip pullovers, hoodies, and loungewear',
+      'Baby blankets, throws, and winter cushions',
+      'Collar trims and cold-weather accessories'
+    ],
+    fashionTrends: 'Neutral ecru, camel, olive, and deep charcoal sherpa fleece lead winter collections for Indian D2C streetwear and export outerwear labels seeking high perceived warmth without heavy freight weight.'
+  },
+  'merino-wool': {
+    slug: 'merino-wool',
+    name: 'Merino Wool',
+    heroDescription: 'Superfine, breathable merino wool and worsted suiting fabric built for year-round tailoring, winter blazers, and luxury menswear. Supplied strictly wholesale in production fresh rolls and surplus stock lots (MOQ 20m).',
+    howItsMade: 'Combed from fine merino fleece fibers with natural crimp, spun into high-twist worsted yarns, and woven into smooth twills, tropical plains, and soft flannel finishes for refined drape.',
+    whereItsMade: 'Sourced from verified global and domestic wool mills and stocked in New Delhi for fast pan-India wholesale supply with statutory GST 5% invoicing.',
+    history: 'Merino wool transformed formal suiting by replacing coarse, heavy woolens with ultra-soft, temperature-regulating cloth capable of moving seamlessly from boardroom tailoring to travel wardrobes.',
+    benefits: [
+      'Ultra-soft against skin with natural thermoregulation and odor resistance',
+      'Strong crease recovery for travel suits and structured trousers',
+      'Available in production fresh rolls and wholesale surplus lots (MOQ 20m)',
+      'Consistent worsted finish tailored for Indian & export suitmakers'
+    ],
+    useCases: [
+      'Bespoke two-piece and three-piece formal suits',
+      'Bandhgalas, sherwanis, and luxury winter kurtas',
+      'Pleated dress trousers and refined blazers',
+      'High-end shawls and winter scarves'
+    ],
+    fashionTrends: 'Luxury tailoring houses prioritize 240–320 GSM merino and worsted wool fabrics in navy, charcoal, taupe, and deep espresso for breathable formalwear that performs across AC offices and cool winter evenings.'
+  },
+  'cotton-velvet': {
+    slug: 'cotton-velvet',
+    name: 'Cotton Velvet',
+    heroDescription: 'Matte-luxe, heavy-pile cotton velvet with rich color saturation and structured drape for blazers, bridal lehengas, and festive wear. Available in production fresh rolls and wholesale surplus lots (MOQ 20m).',
+    howItsMade: 'Woven on specialized double-cloth looms using high-grade combed cotton pile yarns that are cut and brushed to stand upright, delivering a deep, plush nap with breathable natural comfort.',
+    whereItsMade: 'Finished in specialist pile-weaving mills and supplied wholesale from TA-106, Okhla Estate Marg, New Delhi with 14-day uncut returns and 48-hour dispatch.',
+    history: 'Unlike shiny synthetic micro-velvets, cotton velvet delivers an understated, royal matte sheen cherished in classic English smoking jackets, Indian winter bridal couture, and heirloom home interiors.',
+    benefits: [
+      'Breathable natural cotton pile with refined, non-plastic matte sheen',
+      'Resists excessive crushing and holds tailored blazer shapes cleanly',
+      'Supplied in production fresh rolls and wholesale surplus lots (MOQ 20m)',
+      'Deep dye absorption for jewel tones like emerald, wine, and midnight blue'
+    ],
+    useCases: [
+      'Festive Nehru jackets, bandhgalas, and tuxedo blazers',
+      'Winter bridal lehengas, blouses, and embroidered shawls',
+      'Structured evening dresses, skirts, and coats',
+      'Heavy luxury cushions, drapes, and upholstery'
+    ],
+    fashionTrends: 'Cotton velvet is a top seller across Indian wedding and winter seasons as designers move away from synthetic gloss toward breathable, rich matte textures in wine, forest green, black, and antique rust.'
   }
 };

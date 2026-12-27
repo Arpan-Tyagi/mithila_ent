@@ -8,8 +8,8 @@ import { getSiteUrl } from '@/lib/site-url';
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: 'Fabric Remnants | End-of-Roll Pieces',
-  description: 'End-of-roll fabric pieces, each cut as one continuous length. Order the exact length shown to receive that piece.',
+  title: 'Surplus & End-of-Roll Fabric Lots (Wholesale)',
+  description: 'Verified export surplus and end-of-roll fabric stock lots at wholesale prices from New Delhi. Ready to dispatch within 48 hours with GST 5% invoicing.',
   alternates: { canonical: `${getSiteUrl()}/remnants` },
 };
 

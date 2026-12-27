@@ -122,7 +122,7 @@ export default function HomeClient({
     },
     {
       q: "Do you offer wholesale fabric purchasing for designers?",
-      a: "Yes. We supply premium yardage at tiered wholesale rates for domestic artisans and design houses. Wholesale accounts require a valid tax identification number and a minimum order quantity of 50 yards per textile variant."
+      a: "Yes — Mithila Enterprises operates strictly as a wholesale fabric supplier. We sell fresh continuous fabric rolls and export surplus fabric stock lots at wholesale prices, with a minimum order quantity (MOQ) of 20 meters per textile variant."
     }
   ];
 

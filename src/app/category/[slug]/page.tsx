@@ -17,10 +17,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const fabric = fabricData[slug];
   const name = fabric?.name || slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ');
-  const title = `Buy ${name} Fabric Online by the Meter | Wholesale & Retail Delhi`;
+  const title = `Buy ${name} Fabric Wholesale (MOQ 20m)`;
   const description =
     fabric?.heroDescription ||
-    `Order premium ${name} fabric by the meter in India. Fractional 0.5m cuts, single-bolt continuous yardage, and tiered wholesale roll pricing from Mithila Enterprises.`;
+    `Wholesale ${name} fresh fabric rolls and export surplus stock lots at mill prices. MOQ 20 meters, GST 5% invoicing, dispatched in 48 hours from New Delhi.`;
   const siteUrl = getSiteUrl();
   const url = `${siteUrl}/category/${slug}`;
 
@@ -323,11 +323,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
               <div className="flex items-center gap-2">
                 <span className="text-[var(--madder-red)] font-bold text-lg">01</span>
                 <h3 className="font-serif italic font-bold text-lg text-[var(--charcoal-ink)]">
-                  Fractional Continuous Meterage
+                  Wholesale MOQ: 20 Meters
                 </h3>
               </div>
               <p className="font-sans text-xs text-zinc-700 leading-relaxed text-justify">
-                Order custom yardage in 0.5-meter increments starting at 1 meter. We guarantee that orders for 3, 5, or 10 meters are cut as one single, continuous, uninterrupted length off the master bolt — zero stitched scraps or surprise remnant breaks.
+                We supply exclusively in wholesale quantities — both fresh continuous fabric rolls and verified export surplus stock lots — at direct wholesale prices. Minimum order quantity is 20 meters per variant, cut cleanly from the bolt.
               </p>
             </div>
 
@@ -367,18 +367,18 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                 <span className="px-3 py-1 bg-[#f59e0b] text-zinc-950 font-bold text-[10px] uppercase tracking-wider rounded-sm">
                   B2B Commercial Procurement
                 </span>
-                <span className="text-xs text-zinc-400 font-mono">MOQ 50 Meters</span>
+                <span className="text-xs text-zinc-400 font-mono">MOQ 20 Meters</span>
               </div>
               <h2 className="font-serif italic text-3xl md:text-5xl font-bold text-white">
-                Sourcing {category.name} in Bulk Rolls (Thaans)?
+                Sourcing {category.name} Fresh Rolls &amp; Surplus Lots?
               </h2>
               <p className="font-sans text-sm md:text-base text-zinc-300 max-w-2xl leading-relaxed">
-                We supply garment export houses, boutique fashion labels, and bespoke tailoring houses across India with wholesale roll pricing, certified dye-lot continuity, and statutory GST 2.0 invoices (CGST Rule 46) directly from our Okhla warehouse.
+                We supply garment export houses, fashion labels, and wholesale buyers across India with fresh continuous fabric rolls and export surplus stock lots at wholesale prices — with certified dye-lot tracking and statutory GST 2.0 invoices (CGST Rule 46) from our Okhla Estate Marg warehouse.
               </p>
               <div className="flex flex-wrap gap-6 pt-2 font-sans text-xs text-zinc-300">
                 <div className="flex items-center gap-2">
                   <span className="text-[#f59e0b]">✓</span>
-                  <span>50m+ Single Bolt Continuous Rolls</span>
+                  <span>20m MOQ (Fresh Rolls &amp; Surplus Lots)</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <span className="text-[#f59e0b]">✓</span>
@@ -386,7 +386,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                 </div>
                 <div className="flex items-center gap-2">
                   <span className="text-[#f59e0b]">✓</span>
-                  <span>Pan-India Pallet Freight from Okhla Phase-II</span>
+                  <span>Pan-India Freight from TA-106, Okhla Estate Marg</span>
                 </div>
               </div>
             </div>
@@ -394,7 +394,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             <div className="lg:col-span-4 flex flex-col gap-3">
               <a
                 href={`https://wa.me/919818555220?text=${encodeURIComponent(
-                  `Hi Mithila Enterprises, I am inquiring about B2B wholesale roll pricing for ${category.name} (MOQ 50m).`
+                  `Hi Mithila Enterprises, I am inquiring about wholesale pricing for ${category.name} fresh rolls / surplus lots (MOQ 20m).`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"

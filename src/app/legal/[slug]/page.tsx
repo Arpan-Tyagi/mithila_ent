@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const siteUrl = getSiteUrl();
   const url = `${siteUrl}/legal/${slug}`;
-  const title = `${doc.title} | Mithila Enterprises`;
+  const title = doc.title;
   const description = `Read our official ${doc.title.toLowerCase()}. Transparency, legal standards, and Indian consumer protection compliance for Mithila Enterprises.`;
 
   return {
@@ -132,7 +132,7 @@ const legalDocuments: Record<string, LegalDoc> = {
       {
         title: "1. Shipping Protocol",
         paragraphs: [
-          "All domestic orders are processed and dispatched within 48 hours of payment verification. Standard transit times range from 3 to 5 business days. Heavyweight orders exceeding 50 yards are shipped via freight and require a scheduled delivery window. Tracking information is provided immediately upon dispatch."
+          "Mithila Enterprises supplies wholesale fresh fabric rolls and export surplus fabric lots with a minimum order quantity (MOQ) of 20 meters per variant. All domestic orders are processed and dispatched within 48 hours of payment verification. Standard transit times range from 3 to 5 business days. Heavyweight roll orders exceeding 50 meters are shipped via dedicated freight and require a scheduled delivery window. Tracking information is provided immediately upon dispatch."
         ]
       },
       {

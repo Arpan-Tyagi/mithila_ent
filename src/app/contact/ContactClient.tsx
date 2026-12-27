@@ -114,7 +114,7 @@ export default function ContactClient() {
                   </div>
                   <div>
                     <span className="block font-bold text-[10px] uppercase opacity-70">Warehouse</span>
-                    <p className="text-zinc-700 leading-relaxed">TA-106, Okhla Estate Marg, Tughlakabad Extension, Kalkaji New Delhi, Delhi 110019</p>
+                    <p className="text-zinc-700 leading-relaxed">TA-106, Okhla Estate Marg, Tughlakabad Extension, Alaknanda, New Delhi, Delhi 110019</p>
                   </div>
                   <div>
                     <span className="block font-bold text-[10px] uppercase opacity-70">Tax Identity</span>
