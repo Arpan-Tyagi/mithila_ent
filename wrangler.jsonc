@@ -17,6 +17,12 @@
       "0 1 * * *"
     ]
   },
+  "kv_namespaces": [
+    {
+      "binding": "VINEXT_KV_CACHE",
+      "id": "0199336deff3439594a9f68c774e8300"
+    }
+  ],
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://www.mithilaenterprises.co.in",
     "NEXT_PUBLIC_SUPABASE_URL": "https://nhmarliyovmucuqryceg.supabase.co",
