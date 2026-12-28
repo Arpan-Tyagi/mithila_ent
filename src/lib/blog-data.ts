@@ -593,6 +593,291 @@ Q4 (October – December): Fast Replenishment & Surplus Opportunities. Use whole
 
 Mithila Enterprises partners year-round with independent labels, boutiques, and garment manufacturers as a wholesale-only supplier of production fresh fabric rolls and verified export surplus stock lots — with a low 20-meter MOQ, GST 5% invoicing (CGST Rule 46), 14-day uncut returns, and 48-hour dispatch from TA-106, Okhla Estate Marg, Alaknanda, New Delhi - 110019.`
   },
+  {
+    slug: 'export-surplus-fabric-wholesale-delhi-buyers-guide',
+    title: 'Export Surplus Fabric Lots in Delhi: How to Inspect, Price & Buy (MOQ 20m)',
+    date: 'Dec 4, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'How smart Indian apparel brands source verified export surplus fabric stock lots in Delhi without risking defects, short widths, or missing GST invoices. MOQ 20 meters.',
+    coverImage: '/images/fabrics/summer_weave.png',
+    content: `Export surplus fabric is one of the highest-margin sourcing channels available to Indian clothing brands, boutiques, and D2C labels. When international garment factories over-order yarn or finish an export run with spare bolts, that excess cloth — often woven to strict European or North American compliance specs — enters the domestic wholesale market at 25% to 45% below fresh-mill prices.
+
+To buy surplus stock lots profitably without costly surprises, verify four fundamentals before releasing payment. First, inspect usable width end-to-end (measuring selvage-to-selvage at three points along the roll). Second, confirm continuous piece length rather than assuming a stack of cut remnants equals one roll. Third, verify GSM with a calibrated scale and check hand-feel against your garment tech pack. Fourth, confirm GST 5% statutory tax invoicing under Chapters 50–60 so your business claims clean input tax credit (ITC) where eligible.
+
+At Mithila Enterprises, we stock verified export surplus stock lots alongside production fresh fabric rolls strictly at wholesale prices with an MOQ of 20 meters per lot. Every consignment ships within 48 hours from TA-106, Okhla Estate Marg, Alaknanda, New Delhi - 110019 with transparent roll notes.`
+  },
+  {
+    slug: 'production-fresh-rolls-vs-wholesale-surplus-fabric',
+    title: 'Production Fresh Rolls vs Wholesale Surplus Fabric: Which Should Your Brand Buy?',
+    date: 'Dec 5, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Compare production fresh continuous fabric rolls against discounted wholesale surplus stock lots across repeatability, shade continuity, MOQ 20m pricing, and ideal launch types.',
+    coverImage: '/images/fabrics/spring_weave.png',
+    content: `Wholesale buyers often ask whether to build a collection on production fresh fabric rolls or wholesale surplus fabric stock lots. The smartest labels do not pick just one — they use each track strategically based on reorder expectations and cashflow.
+
+Production fresh rolls are milled for active catalog replenishment. Shades remain repeatable across dye lots, roll widths stay uniform, and you can comfortably launch a core bestseller today knowing you can reorder 50m or 500m next month. Choose production fresh rolls for signature shirts, uniform programs, year-round basics, and wholesale B2B accounts that demand exact color continuity.
+
+Wholesale surplus fabric lots are finite overruns from mill or export runs. You gain dramatic per-meter savings and access to premium weaves (merino blends, high-count linen, matte cotton velvet, brushed flannel) at lower capital outlay — ideal for limited-edition drops, festive capsules, Nehru jackets, and market-testing new silhouettes before committing to full mill contracts.
+
+Mithila Enterprises makes switching effortless: both production fresh rolls and wholesale surplus lots start at an accessible 20-meter MOQ, ship within 48 hours from New Delhi, and carry GST 5% invoices with 14-day uncut returns (excluding clearly marked final-sale surplus lots).`
+  },
+  {
+    slug: 'moq-20-meters-wholesale-fabric-small-fashion-brands',
+    title: 'Why a 20m MOQ Beats 100m Thaans for Emerging Indian Fashion Brands',
+    date: 'Dec 7, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Deadstock kills young clothing labels. Run the cashflow math comparing a 20-meter wholesale MOQ against traditional 100m–500m mill minimums across linen, cotton, tweed, and velvet.',
+    coverImage: '/images/fabrics/cotton.png',
+    content: `Most emerging Indian fashion brands do not fail because their designs miss the mark — they run out of working capital trapped inside unsold 100-meter and 500-meter fabric rolls. Traditional wholesale markets force huge per-shade commitments, leaving boutique founders with three slow-moving colors absorbing an entire season's budget.
+
+Run the production math on a 20-meter wholesale MOQ using 58-inch wide cloth. One 20m roll yields roughly 11 to 12 men's shirts (1.6m–1.8m each), 9 to 10 winter blazers (2.0m each), 12 to 13 Nehru jackets (1.5m each), or 8 to 9 tailored kurtas (2.2m–2.4m each). That is the exact size run needed to photograph a drop, ship early pre-orders, and measure real customer sell-through before locking into a 100m production bolt.
+
+Instead of sinking ₹1,00,000 into a single colorway, a 20m MOQ lets you diversify across five high-conviction shades or five fabric categories for the same capital — cutting deadstock risk while keeping true wholesale pricing and GST 5% compliance.
+
+At Mithila Enterprises, every production fresh roll and wholesale surplus stock lot is accessible from a 20-meter MOQ with tiered volume breaks at 50m, 100m, and 500m+.`
+  },
+  {
+    slug: 'gst-5-percent-hsn-codes-wholesale-fabric-india',
+    title: 'GST 5% & HSN Codes for Wholesale Fabrics in India (5111–6001 Cheat Sheet)',
+    date: 'Dec 8, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Quick CBIC-verified reference for Indian apparel buyers: flat 5% GST on unstitched fabrics (Chapters 50–60), exact HSN codes for linen, cotton, wool, velvet, corduroy, and sherpa fleece.',
+    coverImage: '/images/about/fibers.png',
+    content: `Clean GST invoicing protects your clothing brand from disallowed input tax credit (ITC) and audit penalties. Under India's CBIC GST schedule, unstitched fabrics across Chapters 50 to 60 attract a uniform 5% GST rate — split as 2.5% CGST + 2.5% SGST for intra-state supply or 5% IGST for inter-state dispatch. Unlike readymade stitched garments (Chapters 61–62), unstitched fabric sold by the meter does not trigger the ₹2,500 value cliff.
+
+Use this quick HSN reference when verifying wholesale invoices:
+1. HSN 5111 / 5112 — Woven fabrics of carded wool (5111) or combed worsted wool (5112): 5% GST.
+2. HSN 5208 — Woven cotton fabrics (≥85% cotton, ≤200 GSM): 5% GST.
+3. HSN 5309 — Woven fabrics of flax / pure linen: 5% GST.
+4. HSN 5801 — Woven pile fabrics including cotton velvet and corduroy: 5% GST.
+5. HSN 6001 — Knitted or crocheted pile fabrics including sherpa fleece: 5% GST.
+
+Always verify that your supplier's invoice includes mandatory CGST Rule 46 fields: valid GSTIN, sequential invoice number, HSN code, quantity in meters, taxable value, tax split, and place of supply. Mithila Enterprises (GSTIN: 07AGUPM2548P1ZH) issues compliant GST 5% invoices on every 20m+ wholesale order.`
+  },
+  {
+    slug: 'linen-vs-cotton-linen-blend-wholesale-shirting',
+    title: '100% Pure Linen vs Cotton-Linen Blends: Cost, Crease & Wholesale Margin Guide',
+    date: 'Dec 9, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Deciding between 100% pure flax linen and 55/45 or 70/30 cotton-linen blends for your shirting line? Compare wholesale cost, creasing, breathability, and target retail positioning.',
+    coverImage: '/images/fabrics/linen.png',
+    content: `Not every summer shirt needs the raw material cost of 100% wet-spun flax. Understanding exactly when to specify pure linen versus a cotton-linen union blend helps apparel brands hit target retail price points while preserving honest fiber labeling and strong customer reviews.
+
+100% pure flax linen (especially 60 Lea shirting, 145–160 GSM) commands the highest perceived luxury, fastest heat dissipation, cool-to-touch conductivity, and crisp rolling creases that signal genuine quiet luxury. It belongs in ₹2,800–₹6,500+ retail shirts, resortwear sets, and bespoke tailoring.
+
+Cotton-linen blends (commonly 55% linen / 45% cotton or 70% cotton / 30% linen) reduce raw cost by roughly 25%–40%, soften initial stiffness right off the rack, and slightly soften sharp wrinkling for mainstream office and casualwear lines priced between ₹1,499 and ₹2,799. Always disclose exact fiber percentages on garment wash-care labels — never market a blend as "pure linen."
+
+Mithila Enterprises stocks both verified pure flax linen and select cotton-linen blends in production fresh rolls and wholesale surplus lots (MOQ 20m). Order a swatch kit first to compare hand-feel and opacity side by side before cutting bulk.`
+  },
+  {
+    slug: 'fabric-width-44-vs-58-inches-marker-efficiency',
+    title: '44-Inch vs 58-Inch Fabric Width: How Roll Width Cuts Per-Garment Cost',
+    date: 'Dec 11, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'A lower per-meter price can actually cost more per shirt. Learn the cutting-table math comparing narrow 44-inch cloth against full 56–58 inch wholesale rolls.',
+    coverImage: '/images/fabrics/twill.png',
+    content: `New buyers frequently compare wholesale quotes strictly by price per meter — ignoring usable fabric width. That mistake routinely inflates per-garment cost by 10% to 20% on the cutting table.
+
+A narrow 44-inch (112 cm) roll forces sleeves, collars, and bodice panels into longer sequential layouts. A standard men's full-sleeve shirt needs roughly 2.2m to 2.4m on 44-inch cloth. On a full 58-inch (147 cm) roll, front, back, and sleeve pieces nest side-by-side efficiently, bringing consumption down to roughly 1.6m to 1.8m.
+
+Run the real cost math: if a 44-inch fabric costs ₹500/m, your shirt cloth cost is ₹1,150 (2.3m × ₹500). If a 58-inch fabric costs ₹620/m, your shirt cloth cost is ₹1,054 (1.7m × ₹620) — saving ₹96 per shirt while delivering fewer seams and higher marker yield.
+
+Always evaluate quotes by **cost per square meter** and **cost per finished garment**, never just per linear meter. At Mithila Enterprises, our wholesale roll specifications list calibrated usable width upfront across every production fresh roll and surplus lot (MOQ 20m).`
+  },
+  {
+    slug: 'how-to-store-bulk-fabric-rolls-humidity-warehouse',
+    title: 'How to Store Wholesale Fabric Rolls: Preventing Mildew, Sun Fade & Crease Marks',
+    date: 'Dec 12, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Protect your 20m–500m fabric inventory during Indian monsoons and dry summers. Simple warehouse practices for stacking, wrapping, humidity control, and dye-lot labeling.',
+    coverImage: '/images/about/loom.png',
+    content: `Buying great wholesale fabric at the right price means nothing if poor storage ruins half your roll before production starts. Across India's humid monsoon months and harsh UV summers, wool, pure linen, cotton velvet, and natural-dyed cotton require straightforward protective habits.
+
+First, store rolls horizontally on raised slatted racks — never directly on concrete floors where ground moisture wicks upward into lower layers. Second, keep high-pile fabrics (cotton velvet, corduroy, sherpa fleece) supported so heavy stacks do not permanently crush the nap. Third, wrap open rolls in breathable unbleached muslin or perforated poly sleeves rather than sealed plastic traps that condense humidity and invite mildew.
+
+Fourth, block direct sunlight from warehouse windows to prevent vertical fade lines along the outer fold of indigo, wine, and emerald dyes. Fifth, tag every bolt immediately upon receipt with **Fiber, GSM, Width, Dye-Lot Code, and Remaining Meterage** so your cutting master pulls matching shade lots for every production batch.
+
+Every Mithila Enterprises shipment arrives moisture-protected and labeled cleanly from TA-106, Okhla Estate Marg, New Delhi — ready to slot straight onto your rack.`
+  },
+  {
+    slug: 'wholesale-cotton-twill-chinos-overshirts-gsm-guide',
+    title: 'Heavy Cotton Twill (220–320 GSM): Wholesale Guide for Chinos, Workwear & Overshirts',
+    date: 'Dec 13, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'How to pick the right cotton twill weave (2/1 vs 3/1 drill) and GSM weight for tailored chinos, cargo pants, utility overshirts, and workwear jackets. MOQ 20m wholesale.',
+    coverImage: '/images/fabrics/twill.png',
+    content: `Diagonal twill weave is the structural engine behind durable casualwear: chinos, utility overshirts, chore coats, aprons, and cargo trousers. Because weft yarns step diagonally over two or three warp yarns (2/1, 2/2, or 3/1 drill), twill packs higher yarn density per square inch than plain weaves — producing superior tear resistance, cleaner wrinkle masking, and fluid heavy drape.
+
+Select GSM strictly by garment role:
+1. 180–220 GSM Light Twill — Ideal for relaxed summer trousers, structured dresses, and crisp overshirts worn year-round in humid metros.
+2. 230–270 GSM Midweight Chino Twill — The commercial sweet spot for men's and women's chinos, wide-leg trousers, and transitional shirt-jackets.
+3. 280–340 GSM Heavy Drill / Canvas Twill — Engineered for heritage chore coats, cargo pants, workwear aprons, and export outerwear requiring rigid architectural shape.
+
+Always verify mercerization or enzyme-wash finishing for color depth and pre-check warp shrinkage (typically 2%–4% on combed cotton twills). Mithila Enterprises stocks both production fresh cotton twill rolls and wholesale surplus lots starting at a 20-meter MOQ, dispatched within 48 hours with GST 5% invoicing.`
+  },
+  {
+    slug: 'how-to-check-fabric-colorfastness-rub-wash-test',
+    title: 'Simple Colorfastness Tests Before Cutting a 20m+ Wholesale Roll',
+    date: 'Dec 15, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Avoid costly returns from dye bleeding or crocking. Three fast studio checks — dry rub, wet rub, and cold soak — every garment maker should run before bulk cutting.',
+    coverImage: '/images/about/dyes.png',
+    content: `Nothing damages a clothing brand faster than a deep indigo, crimson, or emerald garment that transfers dye onto a customer's sofa or ruins a white laundry load. Running three quick studio checks on a corner swatch takes ten minutes and prevents full-batch returns.
+
+1. Dry Crocking (Rub) Test: Wrap a dry white cotton scrap around your finger and rub the fabric face firmly ten times in each direction. Heavy color transfer indicates loose unfixed surface dye — a major red flag on velvet, corduroy, and dark twills.
+2. Wet Crocking Test: Dampen the white scrap lightly with water, squeeze out excess moisture, and rub firmly ten times. Slight tinting can occur on dark natural indigo, while heavy smearing signals poor washing/fixation at the dye house.
+3. Cold-Soak Bleed Test: Submerge a small swatch alongside a white cotton strip in a clear bowl of cold water for 20 minutes. If the water tints strongly or stains the white strip, run gentle cold-water stabilization and attach clear separate-wash care labels before shipping finished garments.
+
+Mithila Enterprises encourages every B2B buyer to inspect swatches before cutting bulk 20m+ production fresh or wholesale surplus rolls, and backs uncut, unwashed rolls with a 14-day return policy.`
+  },
+  {
+    slug: 'wholesale-velvet-vs-corduroy-winter-capsule-margin',
+    title: 'Cotton Velvet vs Wide-Wale Corduroy: Profit Margin & Sell-Through for Winter Lines',
+    date: 'Dec 16, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Where should winter apparel budgets go? Compare matte cotton velvet (festive/bridal/blazers) against durable corduroy (casual/streetwear/trousers) across demand peaks and MOQ 20m yield.',
+    coverImage: '/images/fabrics/velvet.png',
+    content: `When winter budgets are tight, apparel founders frequently debate between allocating capital to matte cotton velvet or ribbed cotton corduroy. Both are high-margin pile fabrics, yet they serve completely different buyers, price ceilings, and seasonal windows.
+
+Cotton velvet (300–380 GSM) commands peak wedding and festive pricing — Nehru jackets, tuxedo blazers, bridal blouses, and embroidered shawls routinely achieve strong retail markups between October and February. Its narrow risk window is late spring, when heavy velvet slows down sharply. Keeping initial bookings tight at a 20m–40m wholesale MOQ lets you capture wedding demand without carrying idle stock into April.
+
+Corduroy (mid-wale 8–14 WPI and wide/jumbo cord 1.5–8 WPI) sells across a longer autumn-through-early-spring window and appeals to repeat everyday buyers: relaxed trousers, chore jackets, pinafores, and overshirts. It is easier to style casually and holds strong resale consistency across consecutive winters.
+
+Build a balanced winter capsule using 20m MOQ wholesale rolls from Mithila Enterprises — pairing core corduroy neutrals (olive, tobacco, navy) with high-margin matte cotton velvet jewel tones (wine, emerald, jet black).`
+  },
+  {
+    slug: 'worsted-wool-vs-woolen-flannel-suiting-india',
+    title: 'Worsted Wool vs Woolen Flannel: Choosing the Right Suiting Roll in India',
+    date: 'Dec 18, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Smooth high-twist worsted wool or soft napped woolen flannel? Compare yarn combing, drape, climate comfort, and lapel tailoring behavior for Indian menswear brands.',
+    coverImage: '/images/fabrics/wool.png',
+    content: `Suitmakers and menswear labels often lump all wool suiting together, yet worsted wool and woolen flannel behave like completely different materials once tailored and worn.
+
+Worsted wool is made from longer fibers combed strictly parallel before high-twist spinning. The surface stays smooth, clean, and crisp with a subtle natural sheen — making it ideal for formal office suits, year-round blazers, travel trousers, and warm-climate AC boardrooms across Mumbai, Bengaluru, and Delhi. Worsted wool resists pilling and rebounds rapidly from suitcase creases.
+
+Woolen flannel uses shorter carded fibers spun with looser twist and gently milled/brushed to create a soft, matte, slightly fuzzy surface that traps warm air effortlessly. It excels in North Indian winter suits, textured grey trousers, double-breasted coats, and heritage menswear where cozy depth matters more than sleek shine.
+
+Check yarn combing, GSM (240–300 GSM worsted vs 280–360 GSM winter flannel), and roll width (58 inches) before ordering. Mithila Enterprises supplies both production fresh rolls and wholesale surplus wool lots (MOQ 20m) with GST 5% invoices under HSN 5111/5112.`
+  },
+  {
+    slug: 'how-to-read-fabric-swatch-card-gsm-epi-ppi',
+    title: 'How to Read a Wholesale Fabric Swatch Card: GSM, EPI/PPI, Finish & Dye Lot',
+    date: 'Dec 19, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Decode every technical number printed on a wholesale fabric swatch card — GSM, usable width, yarn count, EPI/PPI weave density, finish, and HSN code — before placing a 20m+ order.',
+    coverImage: '/images/about/fibers.png',
+    content: `A wholesale fabric swatch card packs critical manufacturing data into a few lines of code. Reading those specs accurately stops mis-orders and helps designers compare suppliers apples-to-apples.
+
+1. GSM (Grams per Square Meter): Measures areal density independent of roll width. Remember that weave tightness matters too — a crisp 160 GSM twill drapes heavier than an open-weave 160 GSM linen.
+2. Usable Width (Cuttable Width): Usually 1–2 inches narrower than full selvage-to-selvage width to account for pinhole edges. Always calculate markers on cuttable width (e.g., 56" inside a 58" roll).
+3. Yarn Count / Lea / Wale: Cotton uses Ne (e.g., 60s combed), flax linen uses Lea (40/60/80 Lea — 1 Lea = 300 yds/lb), and corduroy uses WPI (wales per inch).
+4. EPI × PPI (Ends × Picks Per Inch): Indicates warp and weft thread density. Higher counts deliver stronger tear resistance and cleaner opacity.
+5. Dye-Lot & HSN Code: Record the dye-lot code for future matching reorders, and confirm the 4-digit HSN code (flat 5% GST across Chapters 50–60).
+
+Order a Mithila Enterprises swatch kit to verify specs directly on your cutting table before locking in your 20m+ wholesale fresh roll or surplus lot.`
+  },
+  {
+    slug: 'bulk-fabric-shrinkage-allowance-production-marker',
+    title: 'Calculating Shrinkage Allowance on Bulk Cutting Tables (Cotton, Linen, Viscose, Lyocell)',
+    date: 'Dec 21, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Exact pre-production shrinkage percentages to build into your garment patterns and wholesale roll orders across cotton, pure linen, viscose rayon, and lyocell.',
+    coverImage: '/images/blog_cotton.png',
+    content: `Nothing derails a garment production run faster than finished medium shirts shrinking down to tight smalls after the customer's first wash. Building accurate fiber-specific shrinkage allowances directly into your pre-production marker protects size consistency and slashes return rates.
+
+Standard working allowances before grading final patterns (always confirm with a 30cm × 30cm studio wash test on your exact roll):
+- Combed / Handloom Cotton: 3%–5% warp (lengthwise), 1%–2% weft.
+- 100% Pure Flax Linen: 3%–5% warp relaxation on initial cold wash (stabilizes after wash 1–2).
+- Viscose Rayon: 5%–10%+ under aggressive washing or heat — gentle cold hand-wash care labels and pre-wash testing are mandatory.
+- Lyocell / Tencel: 2%–3% typical (up to ~4% depending on weave/knit), offering noticeably stronger wet stability than conventional viscose.
+- Brushed Cotton Flannel: 3%–5% warp relaxation.
+
+Always order a 5% buffer on top of net cutting calculations for natural cellulosic rolls (e.g., 21m–22m instead of a razor-tight 20m estimate when running close markers). Mithila Enterprises backs wholesale fresh rolls and surplus stock lots (MOQ 20m) with clear spec sheets and 48h dispatch.`
+  },
+  {
+    slug: 'wholesale-fabric-delhi-okhla-estate-marg-inspection',
+    title: 'Visiting Our Okhla Estate Marg Warehouse: Checklist for Wholesale Fabric Buyers',
+    date: 'Dec 22, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Planning a fabric sourcing trip to Delhi? Visit Mithila Enterprises at TA-106, Okhla Estate Marg, Alaknanda — bring this 5-point inspection checklist for fresh rolls & surplus lots.',
+    coverImage: '/images/fabrics/summer_weave.png',
+    content: `Delhi NCR remains North India's central sourcing hub for apparel labels, garment exporters, and boutique buyers. While traditional bazaars offer volume, buyers increasingly prefer organized warehouse inspection with daylight checking, clear parking, transparent pricing, and formal GST invoicing.
+
+When visiting our warehouse at **TA-106, Okhla Estate Marg, Tughlakabad Extension, Alaknanda, New Delhi - 110019** (Mon–Sat, 10 AM – 7 PM), bring this quick 5-point sourcing checklist:
+1. Target GSM & Garment Silhouette (shirts, blazers, chinos, lehengas, or resortwear).
+2. Preferred Track: repeatable **production fresh rolls** vs discounted **wholesale surplus stock lots** (both MOQ 20m).
+3. Daylight Shade Reference (Pantone chip or physical garment swatch for accurate matching).
+4. Order Volume & Freight Plan (20m–49m starter parcels vs 50m+ bolt freight).
+5. Billing GSTIN Details for immediate CGST Rule 46 compliant 5% GST invoicing.
+
+Call or WhatsApp **+91 9818555220** ahead of your visit so our team can pull your requested category bolts (linen, cotton, Harris-style wool tweed, merino wool, cotton velvet, corduroy, sherpa fleece) onto the inspection table.`
+  },
+  {
+    slug: 'how-to-negotiate-wholesale-fabric-rates-moq-20m',
+    title: '6 Spec-Backed Ways to Get Better Wholesale Fabric Rates (Starting at 20m)',
+    date: 'Dec 24, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Stop asking blindly for "best price." Use these six practical procurement levers — full-bolt breaks, surplus flexibility, width math, and consolidated freight — to cut landed fabric cost.',
+    coverImage: '/images/fabrics/linen.png',
+    content: `Experienced apparel buyers rarely haggle blindly over per-meter rates — they structure orders to lower the supplier's cutting, packing, and dye-lot cost, capturing real discounts without sacrificing quality.
+
+1. Hit Volume Tier Breaks: Stepping up from 20m starter cuts to a 50m single bolt or 100m+ production lot immediately unlocks deeper wholesale tiers (12%–20% extra savings on eligible lines).
+2. Mix Fresh Core + Surplus Capsules: Keep repeatable hero shades on production fresh rolls and move seasonal prints or accent colors into verified export surplus lots for instant 25%–45% savings.
+3. Choose Full 58-Inch Widths: Higher marker efficiency frequently cuts garment cloth cost more than a ₹40/m headline discount.
+4. Stay on In-Stock Colorways: Stock-supported shades skip custom 100m dye-vessel minimums and ship within 48 hours.
+5. Consolidate Freight Across Categories: Combining linen, cotton twill, and winter velvet in one dispatch lowers per-meter transport overhead.
+6. Share Accurate Annual Forecasts: Repeat wholesale accounts with predictable quarterly demand qualify for priority bolt reservations and contract pricing.
+
+Message **+91 9818555220** on WhatsApp with your fabric spec, GSM, and volume tier for a fast wholesale quote.`
+  },
+  {
+    slug: 'swatch-kit-before-20m-wholesale-roll-checklist',
+    title: 'The 5-Minute Swatch Checklist Before Ordering Any 20m+ Wholesale Roll',
+    date: 'Dec 25, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Never cut blind off screen photos. Run this five-minute tactile, opacity, drape, crease, and daylight check on your swatch kit before placing a 20m–500m wholesale roll order.',
+    coverImage: '/images/fabrics/cotton.png',
+    content: `Monitor calibration never tells the whole story about a textile. Before investing in a 20m wholesale roll or a 200m production run, spend five focused minutes running this checklist on your physical swatch:
+
+1. Backlight Opacity Check: Hold the swatch up toward natural window light with your hand behind it. Confirm whether summer shirting or dresses require lining.
+2. Fist Crease Test: Squeeze firmly for five seconds and release. Check whether the crease recovery suits structured formalwear (worsted wool, twill) or relaxed natural character (pure linen).
+3. Drape Over Forearm: Let the swatch hang freely off your hand to compare fluid fall (viscose, lyocell) against architectural body (heavy cotton velvet, wool tweed).
+4. Daylight vs Warm Indoor Shade: Check undertones near a window and under indoor LED lights — especially crucial for wine, charcoal, olive, and navy lots.
+5. Nail-Scratch & Pile Check: On velvet, corduroy, sherpa fleece, and micro-suede, brush the pile lightly in both directions to confirm directional sheen and backing stability.
+
+Mithila Enterprises credits swatch kit purchases back toward your next wholesale roll order — removing guesswork completely before scaling.`
+  },
+  {
+    slug: 'end-of-year-export-surplus-fabric-stock-lot-buying',
+    title: 'Buying End-of-Year Export Surplus Fabric Lots: Quality, Length & Resale Checklist',
+    date: 'Dec 27, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Year-end warehouse clearance releases rare export-grade wool, linen, velvet, and cotton surplus lots. Use this checklist to lock down high-margin stock before Q1 restocks.',
+    coverImage: '/images/fabrics/winter_weave.png',
+    content: `Late December is one of the highest-opportunity windows in the Indian textile calendar. As export factories close autumn/winter production schedules and clear racking space for spring runs, high-spec surplus fabric lots hit the wholesale market at clearance pricing.
+
+Before committing to any year-end surplus lot, confirm four details: Exact Usable Length (ensure pieces meet your marker size without wasting end remnants), Clean Selvages & Absence of Mill Flaws (mark any small edge defects out of your cutting budget upfront), Fiber Composition Realism (especially on linen, wool, and cotton velvet), and Single-Lot Pricing Transparency (compare effective cost/m + GST 5% + freight against fresh-mill quotes).
+
+Smart labels use December surplus deals to pre-build January winter sales, Valentine's velvet capsules, and early Q1 shirting drops with significantly stronger gross margins. Explore current lots at /remnants or message **+91 9818555220** for today's live wholesale surplus stock sheet (MOQ 20m, 48-hour dispatch from TA-106, Okhla Estate Marg, New Delhi).`
+  },
 ];
 
 function isPublished(post: BlogPost): boolean {
