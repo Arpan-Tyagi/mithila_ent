@@ -878,6 +878,62 @@ Before committing to any year-end surplus lot, confirm four details: Exact Usabl
 
 Smart labels use December surplus deals to pre-build January winter sales, Valentine's velvet capsules, and early Q1 shirting drops with significantly stronger gross margins. Explore current lots at /remnants or message **+91 9818555220** for today's live wholesale surplus stock sheet (MOQ 20m, 48-hour dispatch from TA-106, Okhla Estate Marg, New Delhi).`
   },
+  {
+    slug: '20m-roll-winter-blazer-jacket-yield-math',
+    title: 'How Many Blazers, Jackets & Coats Come Out of One 20m Wholesale Roll?',
+    date: 'Dec 29, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Exact cutting-table yield math for 20-meter wholesale rolls on 58-inch wide wool tweed, merino suiting, and cotton velvet — including pattern-matching and nap-direction buffers.',
+    coverImage: '/images/fabrics/tweed.png',
+    content: `Planning a winter capsule drop on a tight budget starts with one exact question: how many finished garments will one 20-meter wholesale roll actually yield? Knowing that number upfront lets founders project unit cloth cost, size runs, and gross margin before cutting a single meter.
+
+On full 56–58 inch (142–147 cm) wide rolls in standard adult sizes (M–L), here are practical working yields from a single 20-meter roll before bold check-matching or XL+ adjustments:
+1. Nehru Jacket / Waistcoat (~1.5m each): 13 pieces per 20m roll.
+2. Single-Breasted Blazer (~2.0m each): 10 pieces per 20m roll.
+3. Double-Breasted Blazer or Bandhgala (~2.3m each): 8 pieces per 20m roll.
+4. Knee-Length Overcoat (~3.0m each): 6 pieces per 20m roll.
+5. Structured Sherwani (~3.2m each): 6 pieces per 20m roll.
+
+Two layout rules change yield immediately: on directional pile fabrics (cotton velvet, corduroy, micro-suede), every panel must run in the same nap direction; on bold windowpane checks or large herringbone repeats, reserve a 10%–15% buffer so pocket flaps, lapels, and center-back seams align cleanly. (Note: under the UK Harris Tweed Act 1993, only Outer Hebrides Orb-marked virgin wool may legally be labeled Harris Tweed; non-Outer-Hebrides cloths are Harris-style or heritage wool tweed.)
+
+Mithila Enterprises supplies both production fresh rolls and wholesale surplus stock lots at a 20-meter MOQ, dispatched within 48 hours from TA-106, Okhla Estate Marg, Alaknanda, New Delhi - 110019 with GST 5% invoices (HSN 5111/5112).`
+  },
+  {
+    slug: 'year-end-wholesale-fabric-buyer-checklist-2027',
+    title: 'Year-End Wholesale Fabric Procurement Checklist: Auditing Roll Stock Before 2027',
+    date: 'Dec 31, 2026',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Close 2026 with clean textile inventory: reconcile remaining roll meterage, preserve dye-lot tags, verify GST Rule 46 invoices, and lock Q1 linen and cotton bookings early.',
+    coverImage: '/images/fabrics/winter_weave.png',
+    content: `Before placing January 2027 mill orders, spend two focused hours auditing the fabric sitting on your warehouse racks. Clean end-of-year stocktaking routinely recovers thousands of rupees in forgotten usable yardage and prevents expensive duplicate reorders.
+
+1. Measure & Tag Every Open Roll: Record fiber composition, GSM, cuttable width, dye-lot code, and remaining continuous length directly on the outer roll tag.
+2. Separate Repeatable Core vs One-Off Surplus: Flag any active production fresh shades that need Q1 replenishment separately from finite export surplus remnants slated for clearance drops.
+3. Inspect Pile & Natural Fibers: Check cotton velvet, corduroy, wool, and sherpa fleece for crushing, edge yellowing, or monsoon humidity damage; store wrapped in breathable muslin off concrete floors.
+4. Reconcile GST Invoices: Confirm every 2026 wholesale purchase invoice includes valid GSTIN, sequential invoice number, 4-digit HSN code (flat 5% GST across Chapters 50–60), quantity in meters, and place of supply per CGST Rule 46.
+5. Pre-Book Q1 Summer Swatches: Request physical swatch kits now so January cutting starts without color or GSM delays.
+
+Mithila Enterprises (GSTIN: 07AGUPM2548P1ZH) supplies wholesale-only production fresh fabric rolls and export surplus stock lots (MOQ 20m, 14-day uncut returns, 48-hour dispatch from TA-106, Okhla Estate Marg, New Delhi).`
+  },
+  {
+    slug: 'spring-summer-2027-shirting-fabric-line-up-india',
+    title: 'Spring/Summer 2027 Shirting Fabric Line-Up: 60 Lea Linen, Poplin, Cambric & Lyocell',
+    date: 'Jan 2, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Plan your Q1–Q2 shirting collection with verified textile specs: 60 Lea pure flax linen (145–160 GSM), combed cotton poplin (110–140 GSM), cambric (80–110 GSM), and low-shrink lyocell.',
+    coverImage: '/images/fabrics/linen.png',
+    content: `Indian spring/summer shirting demand ramps sharply from mid-January onward. Building a balanced collection across four complementary weaves lets apparel brands cover formal officewear, relaxed resortwear, and high-margin luxury shirts without overloading one fabric category.
+
+1. 60 Lea Pure Flax Linen (145–160 GSM): In linen yarn metrology, 1 Lea equals 300 yards per pound, so 60 Lea yields 18,000 yards/lb — the gold-standard sweet spot for breathable, opaque summer shirting with classic rolling creases. Allow 3%–5% warp relaxation shrinkage before cutting.
+2. Combed Cotton Poplin (110–140 GSM): Crisp plain weave with fine warp and slightly heavier weft creating clean collar firmness and executive polish. Ideal for formal business shirting and structured shirt-dresses.
+3. Lightweight Cotton Cambric (80–110 GSM): Balanced high-count plain weave offering airy tropical comfort for summer kurtas, gathered blouses, and lightweight linings.
+4. Lyocell / Tencel vs Viscose Rayon: Lyocell delivers strong wet stability with 2%–3% typical shrinkage (up to ~4% depending on weave), whereas conventional viscose rayon offers fluid drape at lower cost but can shrink 5%–10%+ under aggressive washing or heat.
+
+At Mithila Enterprises, brands can book all four summer tracks strictly wholesale — production fresh rolls for repeatable hero colors and export surplus lots for limited capsules — starting at a 20-meter MOQ, dispatched within 48 hours from New Delhi.`
+  },
 ];
 
 function isPublished(post: BlogPost): boolean {
