@@ -16,7 +16,7 @@ export const fabricData: Record<string, FabricDetails> = {
   linen: {
     slug: 'linen',
     name: 'Linen',
-    heroDescription: 'Renowned for its exceptional breathability, crisp texture, and natural elegance, linen is a premium textile woven from the fibers of the flax plant. It is widely celebrated as the ultimate warm-weather fabric, offering effortless sophistication and timeless appeal.',
+    heroDescription: 'Wholesale pure linen rolls — Irish linen style, Belgian & Indian flax weaves (40–60 lea). MOQ 20m, GST 5% invoicing, 48h dispatch from Okhla, New Delhi.',
     howItsMade: 'Linen production is a labor-intensive process that begins with harvesting flax plants. Once harvested, the plants undergo retting, a process where they are soaked in water to break down the natural pectin holding the fibers together. Following this, the stalks are subjected to scutching and heckling to separate the long, usable fibers from the woody core. These fine fibers are then spun into yarn and woven into fabric. The complexity of extracting and processing flax fibers is why linen is often more expensive than other natural fabrics, as it requires specialized care and expertise at every stage.',
     whereItsMade: 'Historically, the finest linen originated from Europe, specifically countries like Belgium, France, and Italy, where the cool, damp climate is ideal for growing high-quality flax. Today, European linen remains highly prized, though significant production also occurs in Eastern Europe, China, and India. Indian linen, in particular, blends traditional craftsmanship with modern weaving techniques to produce high-quality textiles tailored for both domestic and international markets.',
     history: 'Linen is one of the oldest textiles in human history, with evidence of its use dating back over 30,000 years. In ancient Egypt, linen was considered a symbol of light and purity, famously used for both the everyday garments of the affluent and the mummification of pharaohs. Throughout the Middle Ages and the Renaissance in Europe, linen was the primary fabric for undergarments, bedding, and table dressings—so much so that the word "lingerie" is derived from the French word for linen, "lin". Its historical legacy is deeply intertwined with human civilization, representing resilience and enduring quality.',
@@ -327,5 +327,68 @@ export const fabricData: Record<string, FabricDetails> = {
       'Heavy luxury cushions, drapes, and upholstery'
     ],
     fashionTrends: 'Cotton velvet is a top seller across Indian wedding and winter seasons as designers move away from synthetic gloss toward breathable, rich matte textures in wine, forest green, black, and antique rust.'
+  },
+  'lyocell-tencel': {
+    slug: 'lyocell-tencel',
+    name: 'Lyocell Tencel',
+    heroDescription: 'Buy wholesale lyocell & rayon-lyocell twill fabric rolls (MOQ 20m). Fluid drape, cool hand-feel & breathable weave. GST 5% invoicing, 48h Delhi dispatch.',
+    howItsMade: 'Lyocell is a regenerated cellulose fiber spun from sustainably harvested wood pulp in a closed-loop solvent process that recovers the majority of water and solvent used. It is woven into smooth plain, satin, or twill structures for superior drape and durability compared to standard viscose.',
+    whereItsMade: 'Sourced from verified spinning and weaving mills and stocked at TA-106, Okhla Estate Marg, Tughlakabad Extension, Alaknanda, New Delhi - 110019 as production fresh rolls and wholesale surplus lots.',
+    history: 'Commercialized in the late 20th century as a lower-impact evolution of rayon, lyocell quickly became a staple for premium shirting, resort dresses, and soft tailored trousers across global contemporary labels.',
+    benefits: [
+      'Silky, fluid drape with stronger wet tensile strength than standard viscose',
+      'Naturally cool, breathable moisture management suited to Indian summers',
+      'Accepts deep reactive and pigment prints with crisp edge definition',
+      'Wholesale MOQ 20m with GST 5% invoicing and 14-day uncut returns'
+    ],
+    useCases: [
+      'Resort wear dresses, co-ord sets, and wide-leg trousers',
+      'Fluid button-down shirts, tunics, and camp-collar tops',
+      'Soft summer linings and lightweight pleated skirts',
+      'Contemporary Indo-western kurtas and draped silhouettes'
+    ],
+    fashionTrends: 'Apparel labels across India favor 135–165 GSM lyocell and rayon-lyocell twill for summer-to-monsoon capsule collections because it delivers a luxury silk-like fall at wholesale per-meter economics.'
+  },
+  'donegal-tweed': {
+    slug: 'donegal-tweed',
+    name: 'Donegal Tweed',
+    heroDescription: 'Wholesale Donegal-style flecked wool tweed fabric rolls (MOQ 20m). Textured heritage weave for blazers & coats. GST 5% invoicing, 48h Delhi dispatch.',
+    howItsMade: 'Donegal-style tweed is woven in a plain or herringbone structure with slubbed, multi-colored neps (flecks) spun directly into the yarn. The resulting cloth carries rich visual depth and tactile warmth without relying on printed surface patterns.',
+    whereItsMade: 'Inspired by the classic Irish county weaving tradition of speckled wool tweeds, our Donegal-style wool and wool-blend rolls are supplied strictly wholesale from Okhla, New Delhi. Genuine GI-protected Donegal tweed is woven exclusively in County Donegal, Ireland.',
+    history: 'Originally home-woven in Ireland using local sheep wool and natural moss, lichen, and heather dyes, Donegal-style flecked tweed evolved into a menswear classic celebrated for rugged winter blazers, overcoats, and flat caps.',
+    benefits: [
+      'Distinctive multi-tone flecked surface hides creases and light wear',
+      'Structured heavyweight drape tailored for sharp blazer shoulders',
+      'Insulating warmth well suited to North Indian winter collections',
+      'Available in production fresh and wholesale surplus rolls (MOQ 20m)'
+    ],
+    useCases: [
+      'Winter blazers, sport coats, and tailored Nehru jackets',
+      'Long overcoats, structured capes, and pleated wool trousers',
+      'Heritage flat caps, waistcoats, and cold-weather accessories',
+      'Accent upholstery, ottomans, and boutique interior cushions'
+    ],
+    fashionTrends: 'Modern menswear and womenswear studios pair flecked charcoal, peat brown, and oatmeal Donegal-style tweeds with lightweight viscose linings for versatile urban outerwear.'
+  },
+  'polar-fleece': {
+    slug: 'polar-fleece',
+    name: 'Polar Fleece',
+    heroDescription: 'Buy wholesale polar fleece fabric rolls (MOQ 20m). High-loft anti-pill thermal knit for jackets, hoodies & blankets. GST 5%, 48h Delhi dispatch.',
+    howItsMade: 'Polar fleece is a brushed polyester knit engineered with a dense raised nap on both faces. The brushed fibers trap warm air pockets while allowing moisture vapor to escape, delivering high warmth-to-weight insulation that dries rapidly after washing.',
+    whereItsMade: 'Supplied wholesale in continuous production fresh rolls and export surplus stock lots from TA-106, Okhla Estate Marg, New Delhi - 110019 with 48-hour dispatch across India.',
+    history: 'Developed in the late 1970s as a lightweight, washable alternative to heavy wool, polar fleece transformed outdoor layering, winter activewear, and corporate uniform programs worldwide.',
+    benefits: [
+      'High warmth-to-weight thermal insulation with quick-dry performance',
+      'Anti-pill brushed finish resists fuzzing across repeated wash cycles',
+      'Soft, non-itchy hand-feel suitable for direct skin contact',
+      'Wholesale MOQ 20m with GST 5% invoicing and pan-India courier dispatch'
+    ],
+    useCases: [
+      'Winter zip-up jackets, pullovers, and thermal hoodies',
+      'Kids winterwear, sleepwear, and lined loungewear sets',
+      'Corporate uniform gilets, outdoor liners, and travel blankets',
+      'Neck gaiters, beanies, mittens, and pet bedding'
+    ],
+    fashionTrends: 'Streetwear and winterwear labels layer 240–320 GSM solid and color-blocked polar fleece with contrast nylon ripstop pockets for utilitarian outerwear drops.'
   }
 };

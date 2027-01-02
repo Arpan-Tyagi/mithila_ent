@@ -14,17 +14,24 @@ import { getMithilaPrice, getMithilaMoq, resolveProductImage } from '@/lib/whole
 export const revalidate = 3600; // ISR cache for 1 hour
 
 export const metadata: Metadata = {
-  title: 'Production Fresh & Wholesale Surplus Fabric Rolls (MOQ 20m)',
+  title: 'Wholesale Fabric Catalog (MOQ 20m)',
   description:
-    'Shop wholesale fresh continuous fabric rolls and export surplus stock lots at mill prices. Pure linen, organic cotton, Harris tweed, merino wool, velvet, corduroy & fleece. MOQ 20 meters. GST 5% invoicing.',
+    'Browse 18+ production fresh and wholesale surplus fabric rolls at ₹85–₹129/m (MOQ 20m). Twill, canvas, flannel, cambric, linen & viscose. GST 5% Delhi dispatch.',
   alternates: {
     canonical: `${getSiteUrl()}/shop`,
   },
   openGraph: {
-    title: 'Production Fresh & Wholesale Surplus Fabric Rolls (MOQ 20m)',
+    title: 'Wholesale Fabric Catalog (MOQ 20m) | Mithila Enterprises',
     description:
-      'Wholesale fresh fabric rolls and export surplus stock lots: pure linen, organic cotton, tweed, wool, velvet, corduroy & fleece. MOQ 20m.',
+      'Production fresh & wholesale surplus fabric rolls at ₹85–₹129/m (MOQ 20m). Twill, canvas, flannel, cambric, linen & viscose with GST 5% invoicing.',
     url: `${getSiteUrl()}/shop`,
+    images: [{ url: `${getSiteUrl()}/images/logo.png`, width: 800, height: 600, alt: 'Mithila Enterprises Wholesale Fabric Catalog' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Wholesale Fabric Catalog (MOQ 20m) | Mithila Enterprises',
+    description: 'Production fresh & wholesale surplus fabric rolls (MOQ 20m). GST 5% invoicing from New Delhi.',
+    images: [`${getSiteUrl()}/images/logo.png`],
   },
 };
 
@@ -88,11 +95,11 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   }
 
   if (priceFilter === 'budget') {
-    query = query.lt('wholesale_price', 1000);
+    query = query.lt('wholesale_price', 100);
   } else if (priceFilter === 'standard') {
-    query = query.gte('wholesale_price', 1000).lte('wholesale_price', 2000);
+    query = query.gte('wholesale_price', 100).lte('wholesale_price', 120);
   } else if (priceFilter === 'premium') {
-    query = query.gt('wholesale_price', 2000);
+    query = query.gt('wholesale_price', 120);
   }
 
   if (sort === 'price_asc') {
@@ -292,12 +299,12 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
 
             {/* Price */}
             <div>
-              <h3 className="font-sans font-bold text-xs uppercase tracking-widest text-[var(--charcoal-ink)] mb-4 border-b border-[var(--charcoal-ink)]/10 pb-2">Price Range</h3>
+              <h3 className="font-sans font-bold text-xs uppercase tracking-widest text-[var(--charcoal-ink)] mb-4 border-b border-[var(--charcoal-ink)]/10 pb-2">Wholesale Rate (/m)</h3>
               <div className="flex flex-col gap-2 font-sans text-sm">
-                <Link href={getFilterUrl('price', null)} className={`px-4 py-2.5 rounded transition-colors font-bold ${!priceFilter ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>All Prices</Link>
-                <Link href={getFilterUrl('price', 'budget')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'budget' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>Under ₹1000</Link>
-                <Link href={getFilterUrl('price', 'standard')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'standard' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>₹1000 - ₹2000</Link>
-                <Link href={getFilterUrl('price', 'premium')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'premium' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>Over ₹2000</Link>
+                <Link href={getFilterUrl('price', null)} className={`px-4 py-2.5 rounded transition-colors font-bold ${!priceFilter ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>All Rates</Link>
+                <Link href={getFilterUrl('price', 'budget')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'budget' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>Under ₹100 / m</Link>
+                <Link href={getFilterUrl('price', 'standard')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'standard' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>₹100 – ₹120 / m</Link>
+                <Link href={getFilterUrl('price', 'premium')} className={`px-4 py-2.5 rounded transition-colors font-bold ${priceFilter === 'premium' ? 'bg-[var(--charcoal-ink)] text-white' : 'hover:bg-[var(--charcoal-ink)]/5 text-[var(--charcoal-ink)]'}`}>Over ₹120 / m</Link>
               </div>
             </div>
 

@@ -8,9 +8,15 @@ import { getSiteUrl } from '@/lib/site-url';
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: 'Surplus & End-of-Roll Fabric Lots (Wholesale)',
+  title: 'Surplus & End-of-Roll Fabric Lots',
   description: 'Verified export surplus and end-of-roll fabric stock lots at wholesale prices from New Delhi. Ready to dispatch within 48 hours with GST 5% invoicing.',
   alternates: { canonical: `${getSiteUrl()}/remnants` },
+  openGraph: {
+    title: 'Surplus & End-of-Roll Fabric Lots | Mithila Enterprises',
+    description: 'Verified export surplus and end-of-roll fabric lots at wholesale prices from Okhla, New Delhi. GST 5% invoicing, 48h dispatch.',
+    url: `${getSiteUrl()}/remnants`,
+    images: [{ url: `${getSiteUrl()}/images/logo.png`, width: 800, height: 600, alt: 'Mithila Enterprises Surplus Fabric Lots' }],
+  },
 };
 
 export default async function RemnantsPage() {
@@ -27,7 +33,37 @@ export default async function RemnantsPage() {
       </header>
 
       {remnants.length === 0 ? (
-        <p className="text-[var(--charcoal-ink)]/80">No remnants right now. Check back after our next stocktake.</p>
+        <div className="space-y-6 border-2 border-[var(--charcoal-ink)]/15 bg-white p-8">
+          <p className="font-serif text-xl font-bold text-[var(--charcoal-ink)]">
+            No single-piece end-of-roll remnants are listed right now.
+          </p>
+          <p className="text-sm text-[var(--charcoal-ink)]/80 max-w-2xl leading-relaxed">
+            Our surplus inventory rotates after each warehouse stocktake in Okhla, New Delhi (TA-106, Okhla Estate Marg, Tughlakabad Extension, Alaknanda).
+            While end-of-roll pieces are sold as single continuous cuts, our main catalog remains stocked with production fresh and wholesale surplus fabric rolls starting at MOQ 20 meters with GST 5% invoicing and 48-hour dispatch.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-xs text-zinc-700">
+            <div className="border border-[var(--charcoal-ink)]/10 p-4 bg-[var(--unbleached-cotton)]/40">
+              <p className="font-bold uppercase tracking-wider text-[var(--charcoal-ink)] mb-1">Continuous Inspection</p>
+              <p>Every surplus lot is checked for usable width, shade continuity, and visible weaving defects before listing.</p>
+            </div>
+            <div className="border border-[var(--charcoal-ink)]/10 p-4 bg-[var(--unbleached-cotton)]/40">
+              <p className="font-bold uppercase tracking-wider text-[var(--charcoal-ink)] mb-1">GST 5% Invoicing</p>
+              <p>Full ITC-eligible B2B invoices issued under GSTIN 07AGUPM2548P1ZH for apparel brands, exporters, and tailors.</p>
+            </div>
+            <div className="border border-[var(--charcoal-ink)]/10 p-4 bg-[var(--unbleached-cotton)]/40">
+              <p className="font-bold uppercase tracking-wider text-[var(--charcoal-ink)] mb-1">14-Day Return Policy</p>
+              <p>Uncut, unwashed, and unaltered rolls may be returned within 14 days of delivery per our published terms.</p>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Link href="/shop" className="inline-block bg-[var(--charcoal-ink)] text-white px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-[var(--madder-red)] transition-colors">
+              Browse Full Wholesale Catalog →
+            </Link>
+            <Link href="/wholesale" className="inline-block border-2 border-[var(--charcoal-ink)] text-[var(--charcoal-ink)] px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-[var(--charcoal-ink)] hover:text-white transition-colors">
+              Request Surplus Lot List
+            </Link>
+          </div>
+        </div>
       ) : (
         <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {remnants.map((r) => (

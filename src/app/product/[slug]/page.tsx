@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const supabase = createPublicClient();
   const { data: dbProduct } = await supabase
     .from('products')
-    .select('title, description, product_variants(images)')
+    .select('title, description, gsm, composition, product_variants(price, wholesale_price, wholesale_moq, images)')
     .eq('slug', slug)
     .single();
 
@@ -41,12 +41,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   if (!product) return { title: 'Product Not Found' };
 
-  const title = `${product.title} | Premium Artisan Fabric`;
-  const description =
-    product.description ||
-    `Order ${product.title} fabric online. Continuous fractional meterage, certified artisan quality, and tiered wholesale pricing from Mithila Enterprises.`;
+  const firstVariant = product.product_variants?.[0];
+  const price = Number(firstVariant?.price ?? 0);
+  const moq = Number(firstVariant?.min_order_quantity ?? 20);
+  const gsmLabel = product.gsm ? ` (${product.gsm} GSM)` : '';
+  // Strip color/dash suffix when needed so <title> stays crisp (~50-62 chars) with layout suffix
+  const baseName = product.title.split('—')[0].trim();
+  const shortName = baseName.length > 38 ? `${baseName.slice(0, 35).trim()}…` : baseName;
+  const title = `${shortName}${gsmLabel} Wholesale`;
+
+  const compText = product.composition ? `${product.composition} • ` : '';
+  const priceText = price > 0 ? `₹${price}/m ` : '';
+  const rawDesc = `${compText}${product.gsm ? `${product.gsm} GSM • ` : ''}${priceText}(MOQ ${moq}m) wholesale fabric roll. GST 5% invoicing, 48h Delhi dispatch, 14-day uncut returns.`;
+  const description = rawDesc.length > 158 ? `${rawDesc.slice(0, 155).trim()}...` : rawDesc;
+
   const url = `${siteUrl}/product/${slug}`;
-  const firstImage = product.product_variants?.[0]?.images?.[0] || '/images/logo.png';
+  const firstImage = firstVariant?.images?.[0] || '/images/logo.png';
   const imageUrl = firstImage.startsWith('http') ? firstImage : `${siteUrl}${firstImage}`;
 
   return {
@@ -56,14 +66,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       canonical: url,
     },
     openGraph: {
-      title,
+      title: `${title} | Mithila Enterprises`,
       description,
       url,
       images: [{ url: imageUrl, alt: product.title }],
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: `${title} | Mithila Enterprises`,
       description,
       images: [imageUrl],
     },
@@ -109,28 +119,41 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   }
 
   const siteUrl = getSiteUrl();
+  const variantImages = Array.isArray(defaultVariant.images) && defaultVariant.images.length > 0
+    ? defaultVariant.images.map((img: string) => (img.startsWith('http') ? img : `${siteUrl}${img}`))
+    : [`${siteUrl}/images/logo.png`];
+  const moqMeters = Number(defaultVariant.min_order_quantity ?? 20);
+  const unitPrice = Number(defaultVariant.price ?? 0);
+  const baseRollValue = Math.round(unitPrice * moqMeters);
+  const gstRate = Number(product.gst_rate ?? 5);
+  const gstAmount = Math.round(baseRollValue * (gstRate / 100));
+  const totalRollValue = baseRollValue + gstAmount;
 
   const productLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.title,
-    description: product.description || 'Premium wholesale & retail artisan fabric by the meter',
-    image: defaultVariant.images?.[0]
-      ? [defaultVariant.images[0].startsWith('http') ? defaultVariant.images[0] : `${siteUrl}${defaultVariant.images[0]}`]
-      : [`${siteUrl}/images/logo.png`],
+    description: `${product.composition ? `${product.composition} ` : ''}${product.gsm ? `${product.gsm} GSM ` : ''}wholesale fabric roll from Mithila Enterprises, New Delhi. Minimum order quantity ${moqMeters} meters at ₹${unitPrice}/m with GST ${gstRate}% invoicing.`,
+    image: variantImages,
     sku: defaultVariant.sku || product.id,
+    mpn: defaultVariant.sku || product.id,
     brand: {
       '@type': 'Brand',
       name: 'Mithila Enterprises'
     },
-    material: product.categories?.name || 'Organic Yarn',
-    pattern: product.print || 'Madhubani Inspired',
+    material: product.composition || product.categories?.name || 'Natural Textile',
+    pattern: product.print || 'Woven Finish',
     offers: {
       '@type': 'Offer',
       url: `${siteUrl}/product/${product.slug}`,
       priceCurrency: 'INR',
-      price: defaultVariant.price,
+      price: unitPrice,
       priceValidUntil: oneYearFromToday(),
+      eligibleQuantity: {
+        '@type': 'QuantitativeValue',
+        minValue: moqMeters,
+        unitCode: 'MTR',
+      },
       availability: Number(defaultVariant.stock_quantity ?? 0) > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
       hasMerchantReturnPolicy: {
@@ -297,6 +320,48 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="mt-8">
               <ProductBuyBox productId={product.id} title={product.title} variants={product.product_variants} unit={product.sell_unit} swatch={swatch} />
             </div>
+
+            {/* Wholesale Roll Economics & B2B Specification Guide (unique B2B value) */}
+            <section className="mt-10 p-6 bg-white/80 border border-[var(--charcoal-ink)]/15 rounded-lg space-y-4 font-sans text-[var(--charcoal-ink)]">
+              <div className="flex items-center justify-between gap-2 border-b border-[var(--charcoal-ink)]/10 pb-3">
+                <h2 className="font-serif text-lg font-bold">Wholesale Roll Economics (MOQ {moqMeters}m)</h2>
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[var(--madder-red)]">
+                  B2B Trade Rate
+                </span>
+              </div>
+              <dl className="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">Rate per Meter</dt>
+                  <dd className="text-sm font-bold tabular-nums">₹{unitPrice.toLocaleString('en-IN')} / m</dd>
+                </div>
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">{moqMeters}m Base Total</dt>
+                  <dd className="text-sm font-bold tabular-nums">₹{baseRollValue.toLocaleString('en-IN')}</dd>
+                </div>
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">Est. GST ({gstRate}%)</dt>
+                  <dd className="text-sm font-bold tabular-nums">₹{gstAmount.toLocaleString('en-IN')}</dd>
+                </div>
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">Landed Est. ({moqMeters}m)</dt>
+                  <dd className="text-sm font-bold text-[var(--madder-red)] tabular-nums">₹{totalRollValue.toLocaleString('en-IN')}</dd>
+                </div>
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">HSN Code</dt>
+                  <dd className="text-sm font-bold">{product.hsn_code || '5208 / 5407'}</dd>
+                </div>
+                <div>
+                  <dt className="uppercase tracking-wider text-zinc-600 font-bold mb-0.5">Dispatch SLA</dt>
+                  <dd className="text-sm font-bold">48 Hours (Delhi)</dd>
+                </div>
+              </dl>
+              <p className="text-xs text-zinc-700 leading-relaxed pt-1">
+                Supplied exclusively by Mithila Enterprises (Okhla Industrial Area, New Delhi — GSTIN 07AGUPM2548P1ZH) as production fresh and wholesale surplus fabric rolls.
+                A {moqMeters}m wholesale cut typically yields 8–10 full-sleeve shirts, 6–8 structured kurtas or dresses, or 10–12 trouser lengths depending on pattern layout and {product.usable_width_cm ? `${product.usable_width_cm} cm usable width` : 'roll width'}.
+                Every B2B order includes a GST-compliant tax invoice for full input tax credit (ITC). Uncut, unwashed, and unaltered rolls qualify for returns within 14 days of delivery.
+                Need 100m+ bulk dye-lot pricing or custom GSM sampling? Request a trade quote on WhatsApp or via our wholesale sourcing desk.
+              </p>
+            </section>
 
             {/* Accordion Placeholders for Details */}
             <div className="mt-12">

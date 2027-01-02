@@ -6,17 +6,18 @@ import type { Metadata } from 'next';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: "The Weaver's Journal | Indian Handloom, Organic Dyes & Textile Heritage",
+  title: "The Weaver's Journal | Textile Sourcing Blog",
   description:
-    'Dispatches from the loom floor: expert guides on Indian textile heritage, wireless loom innovations, natural vat indigo dyeing, cotton grading, and circular sustainable fabrics.',
+    'Wholesale textile guides from New Delhi: linen lea counts, cotton GSM benchmarks, corduroy wales, dyeing checks, and export surplus sourcing for garment brands.',
   alternates: {
     canonical: `${getSiteUrl()}/blog`,
   },
   openGraph: {
     title: "The Weaver's Journal | Mithila Enterprises Blog",
     description:
-      'Dispatches from the loom floor: expert guides on Indian textile heritage, wireless loom innovations, natural vat indigo dyeing, and circular sustainable fabrics.',
+      'Wholesale textile guides: linen lea counts, cotton GSM benchmarks, corduroy wales, and bulk sourcing checklists from New Delhi.',
     url: `${getSiteUrl()}/blog`,
+    images: [{ url: `${getSiteUrl()}/images/logo.png`, width: 800, height: 600, alt: "The Weaver's Journal by Mithila Enterprises" }],
   },
 };
 

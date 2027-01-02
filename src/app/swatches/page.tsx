@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getSwatchSettings } from '@/lib/dal/swatch-credit';
 import { getSessionUser } from '@/lib/dal/session';
+import { getSiteUrl } from '@/lib/site-url';
 import SwatchKitClient from './SwatchKitClient';
 
 export const dynamic = 'force-dynamic';
@@ -8,6 +9,7 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: 'Wholesale Swatch Kit',
   description: 'Order fabric swatches to check colour and hand-feel. The kit price comes back as credit on your first fabric order.',
+  alternates: { canonical: `${getSiteUrl()}/swatches` },
   robots: { index: false, follow: true },
 };
 

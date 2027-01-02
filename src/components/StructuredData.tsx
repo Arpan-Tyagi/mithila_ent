@@ -95,25 +95,6 @@ export default function StructuredData() {
     ],
   };
 
-  const breadcrumbsLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Home',
-        item: siteUrl,
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: 'Shop Fabrics',
-        item: `${siteUrl}/shop`,
-      },
-    ],
-  };
-
   return (
     <>
       <script
@@ -127,10 +108,6 @@ export default function StructuredData() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLd(storeLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbsLd) }}
       />
     </>
   );

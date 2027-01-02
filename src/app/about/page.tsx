@@ -4,17 +4,18 @@ import { getSiteContentMap } from '@/lib/content';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Our Heritage, Craftsmanship & Handloom Legacy',
+  title: 'About Our Delhi Textile House (Est. 1984)',
   description:
-    'Discover the legacy of Mithila Enterprises — uniting centuries of Indian weaving traditions, Madhubani cultural motifs, and modern zero-defect textile engineering for domestic and global designers.',
+    'Mithila Enterprises supplies production fresh and wholesale surplus fabric rolls from Okhla, New Delhi. MOQ 20m, GST 5% invoicing, and 48h pan-India dispatch.',
   alternates: {
     canonical: `${getSiteUrl()}/about`,
   },
   openGraph: {
-    title: 'Our Heritage, Craftsmanship & Handloom Legacy | Mithila Enterprises',
+    title: 'About Mithila Enterprises | Delhi Wholesale Textile House',
     description:
-      'Discover the legacy of Mithila Enterprises — uniting centuries of Indian weaving traditions, Madhubani cultural motifs, and modern zero-defect textile engineering.',
+      'Production fresh & wholesale surplus fabric rolls from Okhla, New Delhi. Serving apparel brands and manufacturers since 1984.',
     url: `${getSiteUrl()}/about`,
+    images: [{ url: `${getSiteUrl()}/images/logo.png`, width: 800, height: 600, alt: 'About Mithila Enterprises' }],
   },
 };
 

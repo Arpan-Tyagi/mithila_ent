@@ -1,5 +1,14 @@
+import type { Metadata } from 'next';
 import { createPublicClient } from '@/lib/supabase/public';
 import ProductCard from '@/components/ProductCard';
+import { getSiteUrl } from '@/lib/site-url';
+
+export const metadata: Metadata = {
+  title: 'Search Wholesale Fabrics',
+  description: 'Search production fresh and wholesale surplus fabric rolls by weave, fiber, or print. MOQ 20m, GST 5% invoicing from New Delhi.',
+  alternates: { canonical: `${getSiteUrl()}/search` },
+  robots: { index: false, follow: true },
+};
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const params = await searchParams;

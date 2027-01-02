@@ -31,9 +31,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       canonical: url,
     },
     openGraph: {
-      title,
+      title: `${title} | Mithila Enterprises`,
       description,
       url,
+      images: [{ url: `${siteUrl}/images/logo.png`, width: 800, height: 600, alt: `Mithila Enterprises ${title}` }],
     },
     robots: {
       index: true,
