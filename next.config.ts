@@ -49,7 +49,7 @@ const reportOnlyCsp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://checkout.razorpay.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${supabaseHttp} https://images.unsplash.com https://*.razorpay.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.doubleclick.net`,
+  `img-src 'self' data: blob: ${supabaseHttp} https://www.fabriclicious.com https://images.unsplash.com https://*.razorpay.com https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.doubleclick.net`,
   "font-src 'self' data:",
   `connect-src 'self' ${supabaseHttp} ${supabaseWs} https://api.razorpay.com https://lumberjack.razorpay.com https://*.sentry.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.doubleclick.net`,
   "frame-src https://api.razorpay.com https://checkout.razorpay.com https://www.googletagmanager.com",
@@ -103,6 +103,11 @@ const nextConfig: NextConfig = {
         hostname: supabase.hostname,
         ...(supabase.port ? { port: supabase.port } : {}),
         pathname: "/storage/v1/object/public/**",
+      },
+      {
+        protocol: "https",
+        hostname: "www.fabriclicious.com",
+        pathname: "/images/products/**",
       },
       {
         protocol: "https",

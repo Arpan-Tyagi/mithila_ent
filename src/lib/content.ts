@@ -1,5 +1,6 @@
 import { unstable_cache } from 'next/cache';
 import { createClient } from '@supabase/supabase-js';
+import { normalizeMithilaVariant } from '@/lib/wholesale-pricing';
 
 // Cookie-less anon client for public storefront reads (static/ISR friendly).
 function anon() {
@@ -76,10 +77,10 @@ export const getLatestVariants = unstable_cache(
     try {
       const { data } = await anon()
         .from('product_variants')
-        .select('id, color, price, images, products(title, slug, weave)')
+        .select('id, color, price, wholesale_price, wholesale_moq, images, products(title, slug, weave)')
         .order('created_at', { ascending: false })
         .limit(8);
-      return data || [];
+      return (data || []).map(normalizeMithilaVariant);
     } catch {
       return [];
     }

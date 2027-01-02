@@ -126,12 +126,12 @@ export async function createOrder(cartItems: unknown, shippingAddressInput: unkn
     Number.isFinite(shipRes.rate) && shipRes.rate >= 0 ? shipRes.rate : fallbackShippingRate(weightKg);
   // -------------------------------------------------------------------
 
-  // Create the order atomically on the DB: unit prices, GST (products.gst_rate)
-  // and discounts are computed there, stock rows are locked FOR UPDATE, and the
-  // whole thing is one transaction. The RPC is executable by service_role only
-  // (migration 0040), so the user id is passed from the verified session above.
+  // Create the order atomically on the DB using Mithila wholesale pricing
+  // (COALESCE(wholesale_price, price)) and MOQ floor (20m), leaving
+  // create_order_atomic untouched for Fabriclicious retail orders.
+  // Executable by service_role only.
   const admin = createAdminClient()
-  const { data: orderId, error } = await admin.rpc('create_order_atomic', {
+  const { data: orderId, error } = await admin.rpc('create_wholesale_order_atomic', {
     p_user_id: user.id,
     p_items: items,
     p_shipping: shippingAddress,

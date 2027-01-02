@@ -2,11 +2,14 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { getMithilaMoq, getMithilaPrice, resolveProductImage } from '@/lib/wholesale-pricing';
 
 
 export default function ProductCard({ product }: { product: any }) {
-  const price = product.product_variants?.[0]?.price || 0;
-  const image = product.product_variants?.[0]?.images?.[0] || '';
+  const firstVariant = product.product_variants?.[0];
+  const price = firstVariant ? getMithilaPrice(firstVariant) : 0;
+  const moq = firstVariant ? getMithilaMoq(firstVariant) : 20;
+  const image = resolveProductImage(firstVariant?.images?.[0] || '');
 
   return (
     <Link href={`/product/${product.slug}`} className="block relative group">
@@ -32,7 +35,10 @@ export default function ProductCard({ product }: { product: any }) {
             <h3 className="font-serif font-bold text-[var(--charcoal-ink)] text-lg truncate">{product.title}</h3>
             <p className="font-sans text-xs uppercase tracking-widest opacity-70 mt-1 text-[var(--peacock-blue)] font-bold">{product.weave}</p>
           </div>
-          <p className="font-sans font-black text-[var(--lotus-pink)] mt-4 text-xl">₹{price}</p>
+          <div className="mt-4 flex items-baseline justify-between gap-2">
+            <p className="font-sans font-black text-[var(--lotus-pink)] text-xl">₹{price}<span className="text-xs font-semibold text-[var(--charcoal-ink)]/60">/m</span></p>
+            <span className="font-sans text-[10px] font-bold uppercase tracking-wider text-[var(--charcoal-ink)]/60">MOQ {moq}m</span>
+          </div>
         </div>
       </motion.div>
     </Link>

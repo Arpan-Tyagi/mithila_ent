@@ -8,6 +8,7 @@ import BackgroundPattern from '@/components/vectors/BackgroundPattern';
 import { MotionDiv } from '@/components/Motion';
 import ProductImage from '@/components/ProductImage';
 import { getSiteUrl } from '@/lib/site-url';
+import { normalizeMithilaVariant } from '@/lib/wholesale-pricing';
 
 export const revalidate = 3600;
 
@@ -29,7 +30,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     .eq('slug', slug)
     .single();
 
-  const product = dbProduct;
+  const product = dbProduct
+    ? {
+        ...dbProduct,
+        product_variants: Array.isArray(dbProduct.product_variants)
+          ? dbProduct.product_variants.map(normalizeMithilaVariant)
+          : [],
+      }
+    : null;
 
   if (!product) return { title: 'Product Not Found' };
 
@@ -73,7 +81,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     .eq('slug', slug)
     .single();
 
-  const product = dbProduct;
+  const product = dbProduct
+    ? {
+        ...dbProduct,
+        product_variants: Array.isArray(dbProduct.product_variants)
+          ? dbProduct.product_variants.map(normalizeMithilaVariant)
+          : [],
+      }
+    : null;
 
   if (!product) {
     notFound();
@@ -217,7 +232,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               {product.title}
             </h1>
             <p className="font-sans text-2xl text-[var(--charcoal-ink)] font-bold mb-8">
-              ₹{defaultVariant.price} <span className="text-sm font-normal opacity-80">/ meter</span>
+              ₹{defaultVariant.price} <span className="text-sm font-normal opacity-80">/ meter · Wholesale MOQ {defaultVariant.min_order_quantity}m</span>
             </p>
 
             <div className="space-y-8 text-[var(--charcoal-ink)] opacity-90 font-sans">

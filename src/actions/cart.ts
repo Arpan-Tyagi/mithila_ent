@@ -2,6 +2,7 @@
 
 import { createClient } from '@/lib/supabase/server';
 import { variantIdListSchema } from '@/lib/validation/customer';
+import { getMithilaMoq, getMithilaPrice } from '@/lib/wholesale-pricing';
 
 // Refreshes price and MOQ for the variants in the browser cart. Public data
 // (the RLS read policy only returns active products); the list is capped and
@@ -15,7 +16,7 @@ export async function syncCartVariants(variantIds: string[]) {
 
   const { data, error } = await supabase
     .from('product_variants')
-    .select('id, price, min_order_quantity, max_cut_m, products(sell_unit)')
+    .select('id, price, wholesale_price, wholesale_moq, min_order_quantity, max_cut_m, products(sell_unit)')
     .in('id', ids);
 
   if (error) {
@@ -28,8 +29,8 @@ export async function syncCartVariants(variantIds: string[]) {
     const product = (Array.isArray(v.products) ? v.products[0] : v.products) as { sell_unit?: string } | null;
     return {
       id: v.id as string,
-      price: Number(v.price),
-      min_order_quantity: Number(v.min_order_quantity ?? 1),
+      price: getMithilaPrice(v),
+      min_order_quantity: getMithilaMoq(v),
       max_cut_m: Number(v.max_cut_m ?? 0),
       unit: product?.sell_unit === 'PCS' ? ('PCS' as const) : ('MTR' as const),
     };

@@ -9,6 +9,7 @@ import MobileFilterSheet from '@/components/MobileFilterSheet';
 import SortDropdown from '@/components/SortDropdown';
 import { getSiteContentMap } from '@/lib/content';
 import { getSiteUrl } from '@/lib/site-url';
+import { getMithilaPrice, getMithilaMoq, resolveProductImage } from '@/lib/wholesale-pricing';
 
 export const revalidate = 3600; // ISR cache for 1 hour
 
@@ -347,37 +348,75 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
               </div>
             </div>
 
-            {/* COMING SOON SHOWCASE (Replacing Product Grid) */}
-            <div className="w-full relative sonic-bento-card bg-[var(--unbleached-cotton)] overflow-hidden min-h-[600px] flex items-center justify-center p-8 md:p-16">
-              {/* Subtle texture */}
-              <div className="absolute inset-0 pointer-events-none opacity-20">
-                <BackgroundPattern />
+            {/* LIVE WHOLESALE PRODUCT GRID */}
+            {variants.length > 0 ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {variants.map((variant: any) => {
+                  const wholesalePrice = getMithilaPrice(variant);
+                  const moq = getMithilaMoq(variant);
+                  const imgSrc = resolveProductImage(variant.images?.[0]);
+                  return (
+                    <Link
+                      key={variant.id}
+                      href={`/product/${variant.products?.slug}`}
+                      className="group flex flex-col bg-white border-2 border-[var(--charcoal-ink)] shadow-[4px_4px_0_var(--charcoal-ink)] hover:shadow-[6px_6px_0_var(--madder-red)] hover:border-[var(--madder-red)] transition-all duration-300 rounded-sm overflow-hidden"
+                    >
+                      <div className="relative aspect-[3/4] w-full overflow-hidden bg-neutral-100">
+                        <ProductImage
+                          src={imgSrc}
+                          alt={variant.products?.title || 'Wholesale fabric'}
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                          className="transition-transform duration-500 group-hover:scale-105"
+                        />
+                        <span className="absolute top-3 left-3 inline-block px-2.5 py-1 bg-[var(--charcoal-ink)] text-[var(--unbleached-cotton)] text-[10px] font-bold uppercase tracking-wider rounded-sm whitespace-nowrap">
+                          MOQ {moq}m
+                        </span>
+                        {variant.products?.gsm ? (
+                          <span className="absolute top-3 right-3 inline-block px-2 py-1 bg-white/95 text-[var(--charcoal-ink)] text-[10px] font-bold uppercase tracking-wider rounded-sm border border-[var(--charcoal-ink)]/15 whitespace-nowrap">
+                            {variant.products.gsm} GSM
+                          </span>
+                        ) : null}
+                      </div>
+                      <div className="flex flex-col flex-grow p-4 space-y-2">
+                        <span className="text-[10px] uppercase font-bold tracking-wider text-zinc-600 line-clamp-1">
+                          {variant.products?.weave || variant.products?.categories?.name || 'Wholesale Roll'}
+                        </span>
+                        <h3 className="font-serif font-bold text-base leading-snug text-[var(--charcoal-ink)] group-hover:text-[var(--madder-red)] transition-colors line-clamp-2">
+                          {variant.products?.title}
+                        </h3>
+                        <p className="font-sans text-xs text-zinc-600 line-clamp-1">{variant.color}</p>
+                        <div className="pt-2 mt-auto border-t border-[var(--charcoal-ink)]/10 flex items-baseline justify-between">
+                          <span className="font-sans font-bold text-lg text-[var(--charcoal-ink)]">
+                            ₹{wholesalePrice}
+                            <span className="text-xs font-normal text-zinc-600"> / m</span>
+                          </span>
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--madder-red)]">
+                            Wholesale &rarr;
+                          </span>
+                        </div>
+                      </div>
+                    </Link>
+                  );
+                })}
               </div>
-
-              <div className="relative z-10 text-center max-w-3xl mx-auto space-y-8">
-                {/* Central Motif */}
-                <div className="w-24 h-24 mx-auto relative mb-8">
-                   <Image src="/images/logo.png" alt="Mithila Enterprises Logo" fill className="object-contain drop-shadow-xl" />
+            ) : (
+              <div className="w-full relative sonic-bento-card bg-[var(--unbleached-cotton)] overflow-hidden min-h-[420px] flex items-center justify-center p-8 md:p-16">
+                <div className="absolute inset-0 pointer-events-none opacity-20">
+                  <BackgroundPattern />
                 </div>
-                
-                <h3 className="font-serif italic font-bold text-5xl md:text-6xl text-[var(--charcoal-ink)] leading-[1.1] tracking-tight">
-                  Archiving Our <br/> <span className="text-[var(--madder-red)]">Past Collections</span>.
-                </h3>
-                
-                <p className="font-sans text-lg text-[var(--charcoal-ink)]/90 leading-relaxed max-w-xl mx-auto font-medium">
-                  We are currently organizing our inventory and preparing the digital storefront for our newest curation of heritage textiles.
-                </p>
-                
-                <div className="pt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-                   <Link href="/about" className="px-8 py-3.5 border border-[var(--charcoal-ink)] text-[var(--charcoal-ink)] font-bold text-xs uppercase tracking-[0.2em] hover:bg-[var(--charcoal-ink)]/5 transition-colors rounded">
-                     Our Process
-                   </Link>
-                   <Link href="/" className="sonic-btn-primary px-8 py-3.5 text-xs tracking-[0.2em]">
-                     Return Home
-                   </Link>
+                <div className="relative z-10 text-center max-w-2xl mx-auto space-y-6">
+                  <h3 className="font-serif italic font-bold text-3xl md:text-4xl text-[var(--charcoal-ink)]">
+                    No matching wholesale fabrics found.
+                  </h3>
+                  <p className="font-sans text-sm text-zinc-700">
+                    Clear your filters to browse our active production fresh rolls and wholesale surplus stock lots (MOQ 20m).
+                  </p>
+                  <Link href="/shop" className="inline-block sonic-btn-primary px-8 py-3.5 text-xs tracking-[0.2em]">
+                    View All Fabrics
+                  </Link>
                 </div>
               </div>
-            </div>
+            )}
           </div>
           
         </div>

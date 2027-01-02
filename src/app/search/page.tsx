@@ -1,14 +1,14 @@
-import { createClient } from '@/lib/supabase/server';
+import { createPublicClient } from '@/lib/supabase/public';
 import ProductCard from '@/components/ProductCard';
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const params = await searchParams;
   const query = params.q || '';
-  const supabase = await createClient();
+  const supabase = createPublicClient();
 
   const { data: dbProducts } = await supabase
     .from('products')
-    .select('*, product_variants(price, images)')
+    .select('*, product_variants(price, wholesale_price, wholesale_moq, images)')
     .ilike('title', `%${query}%`)
     .eq('status', 'active');
 

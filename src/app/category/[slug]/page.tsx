@@ -6,6 +6,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { fabricData } from '@/lib/fabric-data';
 import { getSiteUrl } from '@/lib/site-url';
+import { getMithilaPrice, getMithilaMoq, resolveProductImage } from '@/lib/wholesale-pricing';
 
 export const revalidate = 3600;
 
@@ -268,16 +269,23 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
             {variants && variants.length > 0 ? (
-              variants.map((variant) => (
+              variants.map((variant) => {
+                const wholesalePrice = getMithilaPrice(variant);
+                const moq = getMithilaMoq(variant);
+                const imgSrc = resolveProductImage(variant.images?.[0]);
+                return (
                 <Link key={variant.id} href={`/product/${variant.products?.slug}`} className="polaroid-card group flex flex-col w-full bg-[var(--unbleached-cotton)] border border-[var(--charcoal-ink)]/10 shadow-sm hover:shadow-[4px_4px_0_var(--charcoal-ink)] transition-shadow">
                   <div className="aspect-[3/4] bg-neutral-200 mb-4 overflow-hidden rounded-md relative border border-[var(--charcoal-ink)]/5">
-                    {variant.images && variant.images[0] ? (
-                      <Image src={variant.images[0]} fill alt={variant.products?.title || 'Product'} className="object-cover group-hover:scale-105 transition-transform duration-700" sizes="(max-width: 768px) 100vw, 25vw" />
+                    {imgSrc ? (
+                      <Image src={imgSrc} fill alt={variant.products?.title || 'Product'} className="object-cover group-hover:scale-105 transition-transform duration-700" sizes="(max-width: 768px) 100vw, 25vw" />
                     ) : (
                       <div className="w-full h-full bg-neutral-300"></div>
                     )}
+                    <span className="absolute top-3 right-3 bg-[var(--charcoal-ink)] text-[var(--unbleached-cotton)] text-[9px] font-bold px-2.5 py-1 uppercase tracking-wider rounded-sm whitespace-nowrap">
+                      MOQ {moq}m
+                    </span>
                     {variant.products?.is_featured && (
-                      <span className="absolute top-4 left-4 bg-[var(--madder-red)] text-white text-[9px] font-bold px-3 py-1.5 uppercase tracking-wider rounded-md shadow-sm">
+                      <span className="absolute top-3 left-3 bg-[var(--madder-red)] text-white text-[9px] font-bold px-3 py-1 uppercase tracking-wider rounded-sm shadow-sm">
                         Featured
                       </span>
                     )}
@@ -286,10 +294,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                     <span className="text-[9px] uppercase font-bold tracking-wider text-zinc-700">{variant.products?.weave} Weave</span>
                     <h3 className="font-serif font-bold text-lg text-[var(--charcoal-ink)] mt-1 group-hover:text-[var(--madder-red)] transition-colors">{variant.products?.title}</h3>
                     <p className="font-sans text-xs opacity-70 mt-1">{variant.color} colorway</p>
-                    <p className="font-sans font-bold text-[var(--charcoal-ink)] mt-3">₹{variant.price} / meter</p>
+                    <p className="font-sans font-bold text-[var(--charcoal-ink)] mt-3">₹{wholesalePrice} / meter <span className="text-[10px] font-normal text-zinc-600">(MOQ {moq}m)</span></p>
                   </div>
                 </Link>
-              ))
+                );
+              })
             ) : (
               <div className="col-span-full py-24 text-center sonic-bento-card bg-[var(--unbleached-cotton)] border border-[var(--charcoal-ink)]/10 shadow-lg">
                 <div className="w-16 h-16 mx-auto relative mb-6">
