@@ -46,7 +46,8 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   const supabase = createPublicClient();
   let query = supabase
     .from('product_variants')
-    .select('*, products!inner(title, slug, weave, count, construction, gsm, is_featured, tags, categories!inner(name, slug))');
+    .select('*, products!inner(title, slug, weave, count, construction, gsm, is_featured, tags, status, categories!products_category_id_fkey!inner(name, slug))')
+    .eq('products.status', 'active');
     
   if (category) {
     // fallback if no relation works, but products!inner(categories!inner()) allows this:
@@ -87,17 +88,17 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   }
 
   if (priceFilter === 'budget') {
-    query = query.lt('price', 1000);
+    query = query.lt('wholesale_price', 1000);
   } else if (priceFilter === 'standard') {
-    query = query.gte('price', 1000).lte('price', 2000);
+    query = query.gte('wholesale_price', 1000).lte('wholesale_price', 2000);
   } else if (priceFilter === 'premium') {
-    query = query.gt('price', 2000);
+    query = query.gt('wholesale_price', 2000);
   }
 
   if (sort === 'price_asc') {
-    query = query.order('price', { ascending: true });
+    query = query.order('wholesale_price', { ascending: true });
   } else if (sort === 'price_desc') {
-    query = query.order('price', { ascending: false });
+    query = query.order('wholesale_price', { ascending: false });
   } else {
     // Default sorting - we can't easily order by foreign table column in PostgREST unless we do some tricks. 
     // We'll leave it default and sort featured in memory or rely on default ID sort.
