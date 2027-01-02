@@ -934,6 +934,125 @@ Mithila Enterprises (GSTIN: 07AGUPM2548P1ZH) supplies wholesale-only production 
 
 At Mithila Enterprises, brands can book all four summer tracks strictly wholesale — production fresh rolls for repeatable hero colors and export surplus lots for limited capsules — starting at a 20-meter MOQ, dispatched within 48 hours from New Delhi.`
   },
+  {
+    slug: '40-lea-linen-trouser-overshirt-wholesale-india',
+    title: '40 Lea Pure Linen (185–215 GSM) for Trousers, Safari Jackets & Overshirts',
+    date: 'Jan 4, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Why menswear and resortwear brands choose 40 Lea pure flax linen for structured bottoms and outerwear. Verified Lea math (12,000 yds/lb), width yields, and MOQ 20m wholesale buying.',
+    coverImage: '/images/fabrics/linen.png',
+    content: `While 60 Lea linen dominates summer shirting, bottomwear and structured outerwear demand heavier yarn architecture. That is where 40 Lea pure flax linen becomes indispensable for Indian fashion labels and export factories.
+
+In linen yarn metrology, 1 Lea equals 300 yards per pound, so 40 Lea yields 12,000 yards/lb — noticeably thicker and more resilient than 60 Lea (18,000 yds/lb). Woven tightly at 185 to 215 GSM on 56–58 inch wide looms, 40 Lea cloth holds crisp trouser creases, clean pocket flaps, and unlined safari jacket silhouettes without clinging in humid climates.
+
+Practical cutting math from a single 20-meter wholesale roll (58-inch width):
+- Pleated or flat-front trousers (~2.0m each): ~10 pairs per 20m roll.
+- Structured overshirts / safari jackets (~2.1m each): ~9 pieces per 20m roll.
+- Longline kurtas (~2.3m each): ~8 pieces per 20m roll.
+
+Expect 3%–5% warp relaxation shrinkage on the first cold wash; pre-wash test swatches before grading final waistbands. Mithila Enterprises supplies 40 Lea pure flax linen in production fresh rolls and wholesale surplus lots (MOQ 20m, GST 5% HSN 5309, 48h dispatch from TA-106, Okhla Estate Marg, New Delhi).`
+  },
+  {
+    slug: 'gots-organic-cotton-tc-scope-certificate-guide-india',
+    title: 'GOTS Scope vs Transaction Certificates (TC): What Bulk Buyers Must Hold',
+    date: 'Jan 5, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'Verify GOTS organic cotton claims properly in India. Learn why both seller and buyer need active Scope Certificates (SCs) for official Transaction Certificates (TCs) per global-standard.org.',
+    coverImage: '/images/blog_cotton.png',
+    content: `Export buyers and sustainable D2C brands routinely ask suppliers for "GOTS certified organic cotton." Yet many buyers discover too late that a supplier's marketing brochure or old Scope Certificate PDF does not prove chain-of-custody on a specific shipment.
+
+Per official Global Organic Textile Standard (GOTS) rules (global-standard.org), two distinct documents govern bulk fabric trade:
+1. Scope Certificate (SC): Confirms an organization's facilities and processes are currently audited and approved to handle GOTS-certified goods. Expired, suspended, or withdrawn SCs invalidate certification claims.
+2. Transaction Certificate (TC): Links one exact shipment — matching invoice numbers, PO references, net/gross weights, exact fiber %, and USDA NOP compliance statements — from seller to buyer. Critically, **both seller and buyer must hold valid, active Scope Certificates**, and the TC must be issued by the same Approved Certification Body certifying the seller.
+
+Always confirm active SC validity dates and exact label grade ("Organic" ≥95% certified vs "Made with X% Organic Materials" ≥70%) before finalizing export POs. Mithila Enterprises supplies organic and combed cotton wholesale fresh rolls and surplus lots (MOQ 20m, GST 5% HSN 5208) with transparent documentation.`
+  },
+  {
+    slug: 'cotton-poplin-vs-oxford-vs-twill-shirting-wholesale',
+    title: 'Cotton Poplin vs Oxford vs Twill: Building a Q1 Shirting Matrix (MOQ 20m)',
+    date: 'Jan 6, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Three core weaves cover every shirting price tier: crisp poplin (110–140 GSM), textured oxford basketweave, and wrinkle-masking twill. Wholesale planning for Indian brands.',
+    coverImage: '/images/fabrics/cotton.png',
+    content: `Successful shirting brands rarely bet an entire Q1–Q2 launch on a single weave. Combining poplin, oxford, and light cotton twill lets you serve formal officewear, smart-casual weekend drops, and travel-ready essentials from one streamlined vendor.
+
+1. Combed Cotton Poplin (110–140 GSM): Tight plain weave with fine warp and heavier weft creates a cool, smooth, formal finish that presses sharply on collars and French cuffs. Best for executive shirts and crisp shirt-dresses.
+2. Oxford Cloth: Balanced basketweave (typically two fine warp yarns crossing one softer weft) delivers breathable tactile texture, softer collar roll, and effortless casual-smart styling for button-down collars.
+3. Light Cotton Twill (140–210 GSM): Diagonal rib structure packs extra yarn density, masking midday wrinkles, resisting tearing, and draping slightly softer than poplin of identical weight.
+
+With a low 20-meter wholesale MOQ per colorway, brands can sample and validate all three shirting weaves simultaneously — locking repeatable core shades on production fresh rolls and opportunistic prints on wholesale surplus lots.`
+  },
+  {
+    slug: 'how-to-spot-fake-linen-slub-burn-test-bulk-rolls',
+    title: 'Buying Bulk Linen Safely: Slub, Cool-Touch & Burn Checks on 20m+ Rolls',
+    date: 'Jan 7, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Three 60-second studio checks — cool-touch conductivity, irregular slub geometry, and warp/weft yarn burn tests — to verify 100% pure flax before cutting wholesale linen bolts.',
+    coverImage: '/images/fabrics/linen.png',
+    content: `Counterfeit "linen-feel" poly-viscose and unlabeled cotton-flax blends frequently circulate in wholesale markets at suspiciously low per-meter rates. Running three quick checks on both warp and weft yarns before cutting a 20m+ roll protects your brand's credibility and customer trust.
+
+1. Wrist Cool-Touch Check: Authentic flax conducts heat away from skin immediately, feeling noticeably cool for the first couple of seconds even at room temperature. Polyester blends trap heat and feel neutral or warm.
+2. Irregular Slub Inspection: Under natural window light or a 10x loupe, real flax slubs vary organically in length, spacing, and thickness. Faux machine-stamped synthetic slubs repeat at suspiciously regular intervals across the bolt width.
+3. Separate Warp & Weft Burn Test: Test both directions independently using tweezers over a metal dish. Pure flax burns steadily with a paper/wood aroma and crumbles into soft powdery grey ash. Any melting, curling, black chemical smoke, or hard plastic bead proves synthetic polymer content.
+
+Always inspect swatches before scaling to bulk bolts. Mithila Enterprises supplies verified pure flax linen in production fresh rolls and surplus lots (MOQ 20m, 14-day uncut returns, GST 5% HSN 5309).`
+  },
+  {
+    slug: 'export-surplus-viscose-rayon-summer-dresses-india',
+    title: 'Sourcing Export Surplus Viscose & Rayon for Summer Dresses & Co-Ord Sets',
+    date: 'Jan 8, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'How Indian womenswear brands capture strong summer margins using export surplus viscose rayon and lyocell lots — managing wet strength, shrinkage (5%–10%+), and cutting tips.',
+    coverImage: '/images/fabrics/viscose.png',
+    content: `Fluid summer dresses, wrap skirts, and printed co-ord sets dominate Indian Q1–Q2 ecommerce sales. Export surplus viscose rayon and lyocell lots give womenswear labels boutique-level drape and print vibrancy at 25%–45% below fresh-mill cost.
+
+Before committing to any surplus viscose lot, lock down two technical checks:
+1. Shrinkage Reality: Conventional viscose rayon can shrink 5%–10%+ if washed hot or tumble-dried because water weakens its amorphous molecular structure. Lyocell / Tencel is significantly more stable (2%–3% typical, up to ~4%). Always run a 30cm × 30cm cold wash test before grading bulk patterns and include clear gentle-wash care labels.
+2. Cutting Stability: Viscose shifts easily on slick tables. Anchor bolts cleanly with pattern weights, swap in fresh microtex needles (size 65/9 or 70/10) to avoid snagging pulled threads, and finish raw seams with clean French seams or narrow rolled hems.
+
+Start lean with a 20-meter wholesale MOQ per print or solid lot — ideal for testing 8–10 dress silhouettes before restocking hero colors. Message +91 9818555220 for current live surplus lots dispatched within 48 hours from New Delhi.`
+  },
+  {
+    slug: 'custom-vat-dye-runs-100m-moq-lab-dip-guide',
+    title: 'Custom Dye Runs (100m MOQ): Lab-Dip Approval, Shade Matching & Lead Times',
+    date: 'Jan 9, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Industry Guide',
+    excerpt: 'When to move beyond stock shades into custom 100m+ dye runs: preparing Pantone chips, daylight vs LED light-box sign-offs, and realistic production lead times in India.',
+    coverImage: '/images/about/dyes.png',
+    content: `In-stock production fresh rolls (MOQ 20m) cover core neutrals and seasonal hits with 48-hour dispatch. Once a fashion brand grows into signature proprietary colors, custom dye runs (100m MOQ per colorway) become the logical next step.
+
+Follow this clean workflow to prevent expensive shade mismatches:
+1. Submit a Physical Reference: Share a Pantone TCX cotton chip or physical fabric cutting rather than an RGB screen hex code — monitors distort warm olive, taupe, and wine undertones heavily.
+2. Request 2–3 Lab-Dip Options: Evaluate every lab dip under both natural north-facing daylight (D65 equivalent) and warm indoor store lighting (TL84/LED) to catch metamerism before bulk vessel dyeing.
+3. Confirm Shrinkage & Width Post-Dye: Wet processing relaxes cellulose fibers; verify finished cuttable width and GSM on the approved pre-production swatch before releasing full bulk cutting.
+4. Keep Stock Backup: Retain a core hero color in active 20m+ stock rolls while scheduling custom 100m runs ahead of Q2/Q3 festive peaks.
+
+Contact Mithila Enterprises at TA-106, Okhla Estate Marg, Alaknanda, New Delhi - 110019 or WhatsApp +91 9818555220 to discuss custom dye consultations (100m MOQ).`
+  },
+  {
+    slug: 'wholesale-linen-fabric-care-labels-india-brands',
+    title: 'Wash-Care Labels for Pure Linen, Cotton, Viscose & Lyocell Apparel Brands',
+    date: 'Jan 10, 2027',
+    author: 'Mithila Enterprises Wholesale Desk',
+    category: 'Material Science',
+    excerpt: 'Accurate wash-care wording lowers garment returns and protects brand trust. Ready-to-use care instructions for pure linen, combed cotton, viscose rayon, and lyocell collections.',
+    coverImage: '/images/blog_handloom.png',
+    content: `A surprising share of online fashion returns stem from preventable laundry damage — hot-washed viscose shrinking two sizes, bleached dark indigo, or tumble-dried linen losing crisp shape. Clear, honest wash-care labels protect both your customers and your gross margins.
+
+Recommended baseline wording (always verify against your finished garment's dye/trim construction):
+- 100% Pure Flax Linen: Machine wash cold gentle or hand wash cold with mild pH-neutral detergent. Do not bleach. Line dry in shade. Iron warm while slightly damp on reverse.
+- Combed / Handloom Cotton (especially dark natural dyes): Wash separately first 2–3 washes in cold water. Dry in shade to protect pigment depth. Warm iron.
+- Viscose Rayon: Gentle cold hand wash or dry clean recommended. Do not wring or tumble dry (can shrink 5%–10%+ under heat/agitation). Dry flat and steam on low.
+- Lyocell / Tencel: Gentle cold cycle in mesh bag or hand wash cold. Air dry flat or hang. Steam or cool iron on reverse.
+
+Pair accurate care labels with transparent fiber percentages and your verified HSN/GST 5% procurement trail. Mithila Enterprises supplies production fresh rolls and wholesale surplus stock lots (MOQ 20m) across all four summer fiber families from New Delhi.`
+  },
 ];
 
 function isPublished(post: BlogPost): boolean {
